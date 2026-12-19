@@ -25,7 +25,7 @@
   "Animation/States"            ;full_guid #0 #493D3469C51F8833               
   "Animation/Playing"           ;bool      1                                  
   "Animation/Mirror"            ;bool      0                                  
-  "Animation/ClipName"          ;string    "Sprint"                           
+  "Animation/ClipName"          ;string    "Spell"                            
   "Animation/OneShot"           ;bool      0                                  
   "Animation/Interact"          ;string    ""                                 
   "Animation/InteractAt/X"      ;f32       0                                  

@@ -17,7 +17,7 @@
 { Name:s              Value:?                                        }
 //------------------  ----------------------------------------------
   "Text/Font"         ;full_guid #5549D8C8E9220001 #3285CB58BB79E1AD
-  "Text/Text"         ;wstring   "Punch"                            
+  "Text/Text"         ;wstring   "Sword Idle"                       
   "Text/Size"         ;f32       0.300000012                        
   "Text/Color/X"      ;f32       1                                  
   "Text/Color/Y"      ;f32       0.930000007                        

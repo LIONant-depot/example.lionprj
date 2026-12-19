@@ -18,14 +18,14 @@
 { Name:s                        Value:?                                        }
 //----------------------------  ----------------------------------------------
   "Animation/Package"           ;full_guid #E7A0000000004007 #E69E8A8439A9BB1B
-  "Animation/Clip"              ;s32       6                                  
+  "Animation/Clip"              ;s32       4                                  
   "Animation/Time"              ;f32       0                                  
   "Animation/Speed"             ;f32       1                                  
   "Animation/Loop"              ;bool      1                                  
   "Animation/States"            ;full_guid #0 #493D3469C51F8833               
   "Animation/Playing"           ;bool      1                                  
   "Animation/Mirror"            ;bool      0                                  
-  "Animation/ClipName"          ;string    "Spell"                            
+  "Animation/ClipName"          ;string    "Torch"                            
   "Animation/OneShot"           ;bool      0                                  
   "Animation/Interact"          ;string    ""                                 
   "Animation/InteractAt/X"      ;f32       0                                  

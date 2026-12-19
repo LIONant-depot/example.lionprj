@@ -28,8 +28,8 @@
  "AnimPackage/ImportSources[G:0]/Clips[G:1]/Loop"           ;bool 1
  "AnimPackage/ImportSources[G:0]/Clips[G:1]/RootMotion"     ;enum "None"
  "AnimPackage/ImportSources[G:0]/Clips[G:2]/OriginalName"   ;string "Crouch_Idle_Loop"
- "AnimPackage/ImportSources[G:0]/Clips[G:2]/Name"           ;string "Crouch_Idle_Loop"
- "AnimPackage/ImportSources[G:0]/Clips[G:2]/Delete"         ;bool 1
+ "AnimPackage/ImportSources[G:0]/Clips[G:2]/Name"           ;string "Crouch"
+ "AnimPackage/ImportSources[G:0]/Clips[G:2]/Delete"         ;bool 0
  "AnimPackage/ImportSources[G:0]/Clips[G:2]/Loop"           ;bool 1
  "AnimPackage/ImportSources[G:0]/Clips[G:2]/RootMotion"     ;enum "None"
  "AnimPackage/ImportSources[G:0]/Clips[G:3]/OriginalName"   ;string "Dance_Loop"
@@ -73,8 +73,8 @@
  "AnimPackage/ImportSources[G:0]/Clips[G:10]/Loop"          ;bool 1
  "AnimPackage/ImportSources[G:0]/Clips[G:10]/RootMotion"    ;enum "None"
  "AnimPackage/ImportSources[G:0]/Clips[G:11]/OriginalName"  ;string "Idle_Torch_Loop"
- "AnimPackage/ImportSources[G:0]/Clips[G:11]/Name"          ;string "Idle_Torch_Loop"
- "AnimPackage/ImportSources[G:0]/Clips[G:11]/Delete"        ;bool 1
+ "AnimPackage/ImportSources[G:0]/Clips[G:11]/Name"          ;string "Torch"
+ "AnimPackage/ImportSources[G:0]/Clips[G:11]/Delete"        ;bool 0
  "AnimPackage/ImportSources[G:0]/Clips[G:11]/Loop"          ;bool 1
  "AnimPackage/ImportSources[G:0]/Clips[G:11]/RootMotion"    ;enum "None"
  "AnimPackage/ImportSources[G:0]/Clips[G:12]/OriginalName"  ;string "Interact"
@@ -83,8 +83,8 @@
  "AnimPackage/ImportSources[G:0]/Clips[G:12]/Loop"          ;bool 1
  "AnimPackage/ImportSources[G:0]/Clips[G:12]/RootMotion"    ;enum "None"
  "AnimPackage/ImportSources[G:0]/Clips[G:13]/OriginalName"  ;string "Jog_Fwd_Loop"
- "AnimPackage/ImportSources[G:0]/Clips[G:13]/Name"          ;string "Jog"
- "AnimPackage/ImportSources[G:0]/Clips[G:13]/Delete"        ;bool 0
+ "AnimPackage/ImportSources[G:0]/Clips[G:13]/Name"          ;string "Jog_Fwd_Loop"
+ "AnimPackage/ImportSources[G:0]/Clips[G:13]/Delete"        ;bool 1
  "AnimPackage/ImportSources[G:0]/Clips[G:13]/Loop"          ;bool 1
  "AnimPackage/ImportSources[G:0]/Clips[G:13]/RootMotion"    ;enum "None"
  "AnimPackage/ImportSources[G:0]/Clips[G:14]/OriginalName"  ;string "Jump_Land"
@@ -123,8 +123,8 @@
  "AnimPackage/ImportSources[G:0]/Clips[G:20]/Loop"          ;bool 1
  "AnimPackage/ImportSources[G:0]/Clips[G:20]/RootMotion"    ;enum "None"
  "AnimPackage/ImportSources[G:0]/Clips[G:21]/OriginalName"  ;string "Pistol_Idle_Loop"
- "AnimPackage/ImportSources[G:0]/Clips[G:21]/Name"          ;string "Pistol_Idle_Loop"
- "AnimPackage/ImportSources[G:0]/Clips[G:21]/Delete"        ;bool 1
+ "AnimPackage/ImportSources[G:0]/Clips[G:21]/Name"          ;string "Pistol"
+ "AnimPackage/ImportSources[G:0]/Clips[G:21]/Delete"        ;bool 0
  "AnimPackage/ImportSources[G:0]/Clips[G:21]/Loop"          ;bool 1
  "AnimPackage/ImportSources[G:0]/Clips[G:21]/RootMotion"    ;enum "None"
  "AnimPackage/ImportSources[G:0]/Clips[G:22]/OriginalName"  ;string "Pistol_Reload"
@@ -143,8 +143,8 @@
  "AnimPackage/ImportSources[G:0]/Clips[G:24]/Loop"          ;bool 1
  "AnimPackage/ImportSources[G:0]/Clips[G:24]/RootMotion"    ;enum "None"
  "AnimPackage/ImportSources[G:0]/Clips[G:25]/OriginalName"  ;string "Punch_Jab"
- "AnimPackage/ImportSources[G:0]/Clips[G:25]/Name"          ;string "Punch"
- "AnimPackage/ImportSources[G:0]/Clips[G:25]/Delete"        ;bool 0
+ "AnimPackage/ImportSources[G:0]/Clips[G:25]/Name"          ;string "Punch_Jab"
+ "AnimPackage/ImportSources[G:0]/Clips[G:25]/Delete"        ;bool 1
  "AnimPackage/ImportSources[G:0]/Clips[G:25]/Loop"          ;bool 1
  "AnimPackage/ImportSources[G:0]/Clips[G:25]/RootMotion"    ;enum "None"
  "AnimPackage/ImportSources[G:0]/Clips[G:26]/OriginalName"  ;string "Push_Loop"
@@ -154,7 +154,7 @@
  "AnimPackage/ImportSources[G:0]/Clips[G:26]/RootMotion"    ;enum "None"
  "AnimPackage/ImportSources[G:0]/Clips[G:27]/OriginalName"  ;string "Roll"
  "AnimPackage/ImportSources[G:0]/Clips[G:27]/Name"          ;string "Roll"
- "AnimPackage/ImportSources[G:0]/Clips[G:27]/Delete"        ;bool 0
+ "AnimPackage/ImportSources[G:0]/Clips[G:27]/Delete"        ;bool 1
  "AnimPackage/ImportSources[G:0]/Clips[G:27]/Loop"          ;bool 1
  "AnimPackage/ImportSources[G:0]/Clips[G:27]/RootMotion"    ;enum "None"
  "AnimPackage/ImportSources[G:0]/Clips[G:28]/OriginalName"  ;string "Sitting_Enter"
@@ -188,8 +188,8 @@
  "AnimPackage/ImportSources[G:0]/Clips[G:33]/Loop"          ;bool 1
  "AnimPackage/ImportSources[G:0]/Clips[G:33]/RootMotion"    ;enum "None"
  "AnimPackage/ImportSources[G:0]/Clips[G:34]/OriginalName"  ;string "Spell_Simple_Idle_Loop"
- "AnimPackage/ImportSources[G:0]/Clips[G:34]/Name"          ;string "Spell_Simple_Idle_Loop"
- "AnimPackage/ImportSources[G:0]/Clips[G:34]/Delete"        ;bool 1
+ "AnimPackage/ImportSources[G:0]/Clips[G:34]/Name"          ;string "Spell Idle"
+ "AnimPackage/ImportSources[G:0]/Clips[G:34]/Delete"        ;bool 0
  "AnimPackage/ImportSources[G:0]/Clips[G:34]/Loop"          ;bool 1
  "AnimPackage/ImportSources[G:0]/Clips[G:34]/RootMotion"    ;enum "None"
  "AnimPackage/ImportSources[G:0]/Clips[G:35]/OriginalName"  ;string "Spell_Simple_Shoot"
@@ -198,8 +198,8 @@
  "AnimPackage/ImportSources[G:0]/Clips[G:35]/Loop"          ;bool 1
  "AnimPackage/ImportSources[G:0]/Clips[G:35]/RootMotion"    ;enum "None"
  "AnimPackage/ImportSources[G:0]/Clips[G:36]/OriginalName"  ;string "Sprint_Loop"
- "AnimPackage/ImportSources[G:0]/Clips[G:36]/Name"          ;string "Sprint"
- "AnimPackage/ImportSources[G:0]/Clips[G:36]/Delete"        ;bool 0
+ "AnimPackage/ImportSources[G:0]/Clips[G:36]/Name"          ;string "Sprint_Loop"
+ "AnimPackage/ImportSources[G:0]/Clips[G:36]/Delete"        ;bool 1
  "AnimPackage/ImportSources[G:0]/Clips[G:36]/Loop"          ;bool 1
  "AnimPackage/ImportSources[G:0]/Clips[G:36]/RootMotion"    ;enum "None"
  "AnimPackage/ImportSources[G:0]/Clips[G:37]/OriginalName"  ;string "Swim_Fwd_Loop"
@@ -213,13 +213,13 @@
  "AnimPackage/ImportSources[G:0]/Clips[G:38]/Loop"          ;bool 1
  "AnimPackage/ImportSources[G:0]/Clips[G:38]/RootMotion"    ;enum "None"
  "AnimPackage/ImportSources[G:0]/Clips[G:39]/OriginalName"  ;string "Sword_Attack"
- "AnimPackage/ImportSources[G:0]/Clips[G:39]/Name"          ;string "Sword"
- "AnimPackage/ImportSources[G:0]/Clips[G:39]/Delete"        ;bool 0
+ "AnimPackage/ImportSources[G:0]/Clips[G:39]/Name"          ;string "Sword_Attack"
+ "AnimPackage/ImportSources[G:0]/Clips[G:39]/Delete"        ;bool 1
  "AnimPackage/ImportSources[G:0]/Clips[G:39]/Loop"          ;bool 1
  "AnimPackage/ImportSources[G:0]/Clips[G:39]/RootMotion"    ;enum "None"
  "AnimPackage/ImportSources[G:0]/Clips[G:40]/OriginalName"  ;string "Sword_Idle"
- "AnimPackage/ImportSources[G:0]/Clips[G:40]/Name"          ;string "Sword_Idle"
- "AnimPackage/ImportSources[G:0]/Clips[G:40]/Delete"        ;bool 1
+ "AnimPackage/ImportSources[G:0]/Clips[G:40]/Name"          ;string "Sword Idle"
+ "AnimPackage/ImportSources[G:0]/Clips[G:40]/Delete"        ;bool 0
  "AnimPackage/ImportSources[G:0]/Clips[G:40]/Loop"          ;bool 1
  "AnimPackage/ImportSources[G:0]/Clips[G:40]/RootMotion"    ;enum "None"
  "AnimPackage/ImportSources[G:0]/Clips[G:41]/OriginalName"  ;string "Walk_Formal_Loop"
@@ -228,8 +228,8 @@
  "AnimPackage/ImportSources[G:0]/Clips[G:41]/Loop"          ;bool 1
  "AnimPackage/ImportSources[G:0]/Clips[G:41]/RootMotion"    ;enum "None"
  "AnimPackage/ImportSources[G:0]/Clips[G:42]/OriginalName"  ;string "Walk_Loop"
- "AnimPackage/ImportSources[G:0]/Clips[G:42]/Name"          ;string "Walk"
- "AnimPackage/ImportSources[G:0]/Clips[G:42]/Delete"        ;bool 0
+ "AnimPackage/ImportSources[G:0]/Clips[G:42]/Name"          ;string "Walk_Loop"
+ "AnimPackage/ImportSources[G:0]/Clips[G:42]/Delete"        ;bool 1
  "AnimPackage/ImportSources[G:0]/Clips[G:42]/Loop"          ;bool 1
  "AnimPackage/ImportSources[G:0]/Clips[G:42]/RootMotion"    ;enum "None"
  "AnimPackage/PreviewSkin"                                  ;full_guid #18BAA6523DDCABDD #615D479BCA3267B

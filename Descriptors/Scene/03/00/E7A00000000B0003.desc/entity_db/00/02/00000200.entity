@@ -18,7 +18,7 @@
 { Name:s                        Value:?                                        }
 //----------------------------  ----------------------------------------------
   "Animation/Package"           ;full_guid #E7A0000000004007 #E69E8A8439A9BB1B
-  "Animation/Clip"              ;s32       1                                  
+  "Animation/Clip"              ;s32       2                                  
   "Animation/Time"              ;f32       0                                  
   "Animation/Speed"             ;f32       1                                  
   "Animation/Loop"              ;bool      1                                  
