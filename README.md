@@ -8,7 +8,7 @@ game is put together in xLION: assets, prefabs, physics, a script module and a l
   libraries they use (`Cache/dependencies`). See xLION's `documentation/getting_started.md`.
 * **Opening it:** start the editor (`xLION.exe`); with no project named it opens this one. The first open compiles every asset
   into `Cache/`, which takes a while; later opens only compile what changed.
-* **What is in it:** a showcase the editor opens first, four lessons, four zoos, a physics gym and one small game (Soccer) -
+* **What is in it:** a showcase the editor opens first, four lessons, four zoos, two gyms and one small game (Soccer) -
   the table below. Everything is made of the engine's own components: open any Level and select anything to see how it is made.
 * **Assets:** only assets anyone may use (public domain, an open font licence, or LIONant's own under MIT). Each one is listed,
   with its source and licence, in [ASSETS_LICENSES.md](ASSETS_LICENSES.md).
@@ -30,6 +30,7 @@ Asset Browser; double-click a Level to open it, press **Play** (F5) to run it, *
 | `Zoos` | **Physics Zoo** | Joints: pendulums (spherical), a motor (revolute), a lift (prismatic with limits), springs, a weld that breaks; mass. |
 | `Zoos` | **Text Zoo** | The Text component: orientation, alignment, wrapping, size (world and screen), depth, opacity. |
 | `Gyms` | **Physics Gym** | A sandbox: a brick wall of 84 bodies, bowling, a seesaw, a ball run and a tower. In Play, B fires a box at the mouse and H drags a body. |
+| `Gyms` | **Player Gym** | Walk a character (W A S D, Shift, Space, C) with a camera that follows it (`CameraFollow`): steps, slopes, stairs, a moving platform, a turntable, crates to push, ice, jumps, a low roof. |
 | `Soccer` | **Soccer** | A complete small game (below). |
 
 In Play: hold the right mouse button and move to look, W A S D to fly while it is held, the wheel to zoom.
