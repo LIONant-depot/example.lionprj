@@ -1,5 +1,5 @@
 
-[ ComponentDeps : 21 ]
+[ ComponentDeps : 22 ]
 { Guid:G             Name:s                    Module:G }
 //-----------------  ------------------------  --------
                  #0  "Entity"                     #0   
@@ -21,5 +21,6 @@
   #77DF28B87C62ABFF  "PhysicsBodyProperties"      #0   
   #A9796E2BB77BADA6  "CameraFollow"               #0   
   #B17052371C9F7064  "PhysicsColliderCapsule"     #0   
+  #B9614C9FE38976D3  "WorldBounds"                #0   
   #E3B47B7275F30E4F  "SkinnedMesh"                #0   
   #F42E683502B758A5  "RenderTransform"            #0   

@@ -7,12 +7,12 @@
 // New Types
 < s32:d u32:g s16:C u16:H s8:c u8:h f32:f f64:F string:s wstring:S u64:G s64:D bool:c full_guid:GG enum:s >
 
-[ xProperties : 377 ]
+[ xProperties : 392 ]
 { Name:s                        Value:?   }
 //----------------------------  ---------
   "Scene/ParentScenes[]"        ;s64 0   
   "Scene/ExternalRefs[]"        ;s64 0   
-  "Scene/ActiveEntities[]"      ;s64 124 
+  "Scene/ActiveEntities[]"      ;s64 129 
   "Scene/ActiveEntities[G:0]"   ;u64 #1  
   "Scene/ActiveEntities[G:1]"   ;u64 #2  
   "Scene/ActiveEntities[G:2]"   ;u64 #3  
@@ -137,8 +137,13 @@
   "Scene/ActiveEntities[G:121]"  ;u64 #349
   "Scene/ActiveEntities[G:122]"  ;u64 #400
   "Scene/ActiveEntities[G:123]"  ;u64 #401
-  "Scene/Folders[]"              ;s64 0   
-  "Scene/EntityNames[]"           ;s64    124             
+  "Scene/ActiveEntities[G:124]"  ;u64 #9E0
+  "Scene/ActiveEntities[G:125]"   ;u64    #9E1            
+  "Scene/ActiveEntities[G:126]"   ;u64    #9E2            
+  "Scene/ActiveEntities[G:127]"   ;u64    #9E3            
+  "Scene/ActiveEntities[G:128]"   ;u64    #9E4            
+  "Scene/Folders[]"               ;s64    0               
+  "Scene/EntityNames[]"           ;s64    129             
   "Scene/EntityNames[G:0]/Id"     ;u64    #1              
   "Scene/EntityNames[G:0]/Name"   ;string "Sun"           
   "Scene/EntityNames[G:1]/Id"     ;u64    #2              
@@ -325,11 +330,11 @@
   "Scene/EntityNames[G:91]/Name"  ;string "Pin 5"         
   "Scene/EntityNames[G:92]/Id"    ;u64    #305            
   "Scene/EntityNames[G:92]/Name"  ;string "Pin 6"         
-  "Scene/EntityNames[G:93]/Id"    ;u64    #306            
-  "Scene/EntityNames[G:93]/Name"  ;string "Pin 7"         
-  "Scene/EntityNames[G:94]/Id"    ;u64    #307            
-  "Scene/EntityNames[G:94]/Name"  ;string "Pin 8"         
-  "Scene/EntityNames[G:95]/Id"    ;u64    #308            
+  "Scene/EntityNames[G:93]/Id"     ;u64    #306            
+  "Scene/EntityNames[G:93]/Name"   ;string "Pin 7"         
+  "Scene/EntityNames[G:94]/Id"     ;u64    #307            
+  "Scene/EntityNames[G:94]/Name"   ;string "Pin 8"         
+  "Scene/EntityNames[G:95]/Id"     ;u64    #308            
   "Scene/EntityNames[G:95]/Name"   ;string "Pin 9"         
   "Scene/EntityNames[G:96]/Id"     ;u64    #309            
   "Scene/EntityNames[G:96]/Name"   ;string "Pin 10"        
@@ -387,3 +392,13 @@
   "Scene/EntityNames[G:122]/Name"  ;string "Title"         
   "Scene/EntityNames[G:123]/Id"    ;u64    #401            
   "Scene/EntityNames[G:123]/Name"  ;string "Sub"           
+  "Scene/EntityNames[G:124]/Id"    ;u64    #9E0            
+  "Scene/EntityNames[G:124]/Name"  ;string "Edge North"    
+  "Scene/EntityNames[G:125]/Id"    ;u64    #9E1            
+  "Scene/EntityNames[G:125]/Name"  ;string "Edge South"    
+  "Scene/EntityNames[G:126]/Id"    ;u64    #9E2            
+  "Scene/EntityNames[G:126]/Name"  ;string "Edge West"     
+  "Scene/EntityNames[G:127]/Id"    ;u64    #9E3            
+  "Scene/EntityNames[G:127]/Name"  ;string "Edge East"     
+  "Scene/EntityNames[G:128]/Id"    ;u64    #9E4            
+  "Scene/EntityNames[G:128]/Name"  ;string "World Bounds"  

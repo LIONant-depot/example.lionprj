@@ -82,7 +82,7 @@
 [ xProperties : 14 ]
 { Name:s                         Value:?           }
 //-----------------------------  -----------------
-  "Transform/Position/X"         ;f32  8          
+  "Transform/Position/X"         ;f32  5          
   "Transform/Position/Y"         ;f32  5.5        
   "Transform/Position/Z"         ;f32  1          
   "Transform/Rotation/X"         ;f32  0          

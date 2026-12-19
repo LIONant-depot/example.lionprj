@@ -7,12 +7,12 @@
 // New Types
 < s32:d u32:g s16:C u16:H s8:c u8:h f32:f f64:F string:s wstring:S u64:G s64:D bool:c full_guid:GG enum:s >
 
-[ xProperties : 65 ]
+[ xProperties : 80 ]
 { Name:s                          Value:?                  }
 //------------------------------  ------------------------
   "Scene/ParentScenes[]"          ;s64    0               
   "Scene/ExternalRefs[]"          ;s64    0               
-  "Scene/ActiveEntities[]"        ;s64    20              
+  "Scene/ActiveEntities[]"        ;s64    25              
   "Scene/ActiveEntities[G:0]"     ;u64    #1              
   "Scene/ActiveEntities[G:1]"     ;u64    #2              
   "Scene/ActiveEntities[G:2]"     ;u64    #3              
@@ -33,8 +33,13 @@
   "Scene/ActiveEntities[G:17]"    ;u64    #401            
   "Scene/ActiveEntities[G:18]"    ;u64    #402            
   "Scene/ActiveEntities[G:19]"    ;u64    #403            
+  "Scene/ActiveEntities[G:20]"    ;u64    #9E0            
+  "Scene/ActiveEntities[G:21]"    ;u64    #9E1            
+  "Scene/ActiveEntities[G:22]"    ;u64    #9E2            
+  "Scene/ActiveEntities[G:23]"    ;u64    #9E3            
+  "Scene/ActiveEntities[G:24]"    ;u64    #9E4            
   "Scene/Folders[]"               ;s64    0               
-  "Scene/EntityNames[]"           ;s64    20              
+  "Scene/EntityNames[]"           ;s64    25              
   "Scene/EntityNames[G:0]/Id"     ;u64    #1              
   "Scene/EntityNames[G:0]/Name"   ;string "Sun"           
   "Scene/EntityNames[G:1]/Id"     ;u64    #2              
@@ -75,3 +80,13 @@
   "Scene/EntityNames[G:18]/Name"  ;string "Ball"          
   "Scene/EntityNames[G:19]/Id"    ;u64    #403            
   "Scene/EntityNames[G:19]/Name"  ;string "Bench"         
+  "Scene/EntityNames[G:20]/Id"    ;u64    #9E0            
+  "Scene/EntityNames[G:20]/Name"  ;string "Edge North"    
+  "Scene/EntityNames[G:21]/Id"    ;u64    #9E1            
+  "Scene/EntityNames[G:21]/Name"  ;string "Edge South"    
+  "Scene/EntityNames[G:22]/Id"    ;u64    #9E2            
+  "Scene/EntityNames[G:22]/Name"  ;string "Edge West"     
+  "Scene/EntityNames[G:23]/Id"    ;u64    #9E3            
+  "Scene/EntityNames[G:23]/Name"  ;string "Edge East"     
+  "Scene/EntityNames[G:24]/Id"    ;u64    #9E4            
+  "Scene/EntityNames[G:24]/Name"  ;string "World Bounds"  

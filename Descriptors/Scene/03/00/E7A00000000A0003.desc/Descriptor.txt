@@ -7,12 +7,12 @@
 // New Types
 < s32:d u32:g s16:C u16:H s8:c u8:h f32:f f64:F string:s wstring:S u64:G s64:D bool:c full_guid:GG enum:s >
 
-[ xProperties : 200 ]
+[ xProperties : 215 ]
 { Name:s                        Value:?   }
 //----------------------------  ---------
   "Scene/ParentScenes[]"        ;s64 0   
   "Scene/ExternalRefs[]"        ;s64 0   
-  "Scene/ActiveEntities[]"      ;s64 65  
+  "Scene/ActiveEntities[]"      ;s64 70  
   "Scene/ActiveEntities[G:0]"   ;u64 #1  
   "Scene/ActiveEntities[G:1]"   ;u64 #2  
   "Scene/ActiveEntities[G:2]"   ;u64 #3  
@@ -78,8 +78,13 @@
   "Scene/ActiveEntities[G:62]"    ;u64    #2AF            
   "Scene/ActiveEntities[G:63]"    ;u64    #400            
   "Scene/ActiveEntities[G:64]"    ;u64    #401            
+  "Scene/ActiveEntities[G:65]"    ;u64    #9E0            
+  "Scene/ActiveEntities[G:66]"    ;u64    #9E1            
+  "Scene/ActiveEntities[G:67]"    ;u64    #9E2            
+  "Scene/ActiveEntities[G:68]"    ;u64    #9E3            
+  "Scene/ActiveEntities[G:69]"    ;u64    #9E4            
   "Scene/Folders[]"               ;s64    0               
-  "Scene/EntityNames[]"           ;s64    65              
+  "Scene/EntityNames[]"           ;s64    70              
   "Scene/EntityNames[G:0]/Id"     ;u64    #1              
   "Scene/EntityNames[G:0]/Name"   ;string "Sun"           
   "Scene/EntityNames[G:1]/Id"     ;u64    #2              
@@ -133,11 +138,11 @@
   "Scene/EntityNames[G:25]/Id"    ;u64    #230            
   "Scene/EntityNames[G:25]/Name"  ;string "Label Slope 20"
   "Scene/EntityNames[G:26]/Id"    ;u64    #231            
-  "Scene/EntityNames[G:26]/Name"  ;string "Label Slope 35"
-  "Scene/EntityNames[G:27]/Id"    ;u64    #232            
-  "Scene/EntityNames[G:27]/Name"  ;string "Label Slope 50"
-  "Scene/EntityNames[G:28]/Id"    ;u64    #23F            
-  "Scene/EntityNames[G:28]/Name"  ;string "Label Slopes"  
+  "Scene/EntityNames[G:26]/Name"  ;string "Label Slope 35" 
+  "Scene/EntityNames[G:27]/Id"    ;u64    #232             
+  "Scene/EntityNames[G:27]/Name"  ;string "Label Slope 50" 
+  "Scene/EntityNames[G:28]/Id"    ;u64    #23F             
+  "Scene/EntityNames[G:28]/Name"  ;string "Label Slopes"   
   "Scene/EntityNames[G:29]/Id"    ;u64    #240             
   "Scene/EntityNames[G:29]/Name"  ;string "Stair 1"        
   "Scene/EntityNames[G:30]/Id"    ;u64    #241             
@@ -210,3 +215,13 @@
   "Scene/EntityNames[G:63]/Name"  ;string "Title"          
   "Scene/EntityNames[G:64]/Id"    ;u64    #401             
   "Scene/EntityNames[G:64]/Name"  ;string "Sub"            
+  "Scene/EntityNames[G:65]/Id"    ;u64    #9E0             
+  "Scene/EntityNames[G:65]/Name"  ;string "Edge North"     
+  "Scene/EntityNames[G:66]/Id"    ;u64    #9E1             
+  "Scene/EntityNames[G:66]/Name"  ;string "Edge South"     
+  "Scene/EntityNames[G:67]/Id"    ;u64    #9E2             
+  "Scene/EntityNames[G:67]/Name"  ;string "Edge West"      
+  "Scene/EntityNames[G:68]/Id"    ;u64    #9E3             
+  "Scene/EntityNames[G:68]/Name"  ;string "Edge East"      
+  "Scene/EntityNames[G:69]/Id"    ;u64    #9E4             
+  "Scene/EntityNames[G:69]/Name"  ;string "World Bounds"   

@@ -7,12 +7,12 @@
 // New Types
 < s32:d u32:g s16:C u16:H s8:c u8:h f32:f f64:F string:s wstring:S u64:G s64:D bool:c full_guid:GG enum:s >
 
-[ xProperties : 119 ]
+[ xProperties : 134 ]
 { Name:s                         Value:?                  }
 //-----------------------------  ------------------------
   "Scene/ParentScenes[]"         ;s64    0               
   "Scene/ExternalRefs[]"         ;s64    0               
-  "Scene/ActiveEntities[]"       ;s64    38              
+  "Scene/ActiveEntities[]"       ;s64    43              
   "Scene/ActiveEntities[G:0]"    ;u64    #1              
   "Scene/ActiveEntities[G:1]"    ;u64    #2              
   "Scene/ActiveEntities[G:2]"    ;u64    #3              
@@ -51,8 +51,13 @@
   "Scene/ActiveEntities[G:35]"   ;u64    #14F            
   "Scene/ActiveEntities[G:36]"   ;u64    #150            
   "Scene/ActiveEntities[G:37]"   ;u64    #200            
+  "Scene/ActiveEntities[G:38]"   ;u64    #9E0            
+  "Scene/ActiveEntities[G:39]"   ;u64    #9E1            
+  "Scene/ActiveEntities[G:40]"   ;u64    #9E2            
+  "Scene/ActiveEntities[G:41]"   ;u64    #9E3            
+  "Scene/ActiveEntities[G:42]"   ;u64    #9E4            
   "Scene/Folders[]"              ;s64    0               
-  "Scene/EntityNames[]"          ;s64    38              
+  "Scene/EntityNames[]"          ;s64    43              
   "Scene/EntityNames[G:0]/Id"    ;u64    #1              
   "Scene/EntityNames[G:0]/Name"  ;string "Sun"           
   "Scene/EntityNames[G:1]/Id"    ;u64    #2              
@@ -69,11 +74,11 @@
   "Scene/EntityNames[G:6]/Name"  ;string "Red Light"     
   "Scene/EntityNames[G:7]/Id"    ;u64    #111            
   "Scene/EntityNames[G:7]/Name"  ;string "Green Light"   
-  "Scene/EntityNames[G:8]/Id"    ;u64    #112            
-  "Scene/EntityNames[G:8]/Name"  ;string "Blue Light"    
-  "Scene/EntityNames[G:9]/Id"    ;u64    #114            
-  "Scene/EntityNames[G:9]/Name"  ;string "White Ball"    
-  "Scene/EntityNames[G:10]/Id"   ;u64    #11F            
+  "Scene/EntityNames[G:8]/Id"     ;u64    #112            
+  "Scene/EntityNames[G:8]/Name"   ;string "Blue Light"    
+  "Scene/EntityNames[G:9]/Id"     ;u64    #114            
+  "Scene/EntityNames[G:9]/Name"   ;string "White Ball"    
+  "Scene/EntityNames[G:10]/Id"    ;u64    #11F            
   "Scene/EntityNames[G:10]/Name"  ;string "Label Colour"  
   "Scene/EntityNames[G:11]/Id"    ;u64    #120            
   "Scene/EntityNames[G:11]/Name"  ;string "Sharp Spot"    
@@ -129,3 +134,13 @@
   "Scene/EntityNames[G:36]/Name"  ;string "Rolling Ball"  
   "Scene/EntityNames[G:37]/Id"    ;u64    #200            
   "Scene/EntityNames[G:37]/Name"  ;string "Title"         
+  "Scene/EntityNames[G:38]/Id"    ;u64    #9E0            
+  "Scene/EntityNames[G:38]/Name"  ;string "Edge North"    
+  "Scene/EntityNames[G:39]/Id"    ;u64    #9E1            
+  "Scene/EntityNames[G:39]/Name"  ;string "Edge South"    
+  "Scene/EntityNames[G:40]/Id"    ;u64    #9E2            
+  "Scene/EntityNames[G:40]/Name"  ;string "Edge West"     
+  "Scene/EntityNames[G:41]/Id"    ;u64    #9E3            
+  "Scene/EntityNames[G:41]/Name"  ;string "Edge East"     
+  "Scene/EntityNames[G:42]/Id"    ;u64    #9E4            
+  "Scene/EntityNames[G:42]/Name"  ;string "World Bounds"  

@@ -30,12 +30,12 @@
 [ xProperties : 19 ]
 { Name:s                                       Value:?   }
 //-------------------------------------------  ---------
-  "PhysicsDynamics/LinearVelocity/X"           ;f32  14 
+  "PhysicsDynamics/LinearVelocity/X"           ;f32  9  
   "PhysicsDynamics/LinearVelocity/Y"           ;f32  0  
   "PhysicsDynamics/LinearVelocity/Z"           ;f32  0  
   "PhysicsDynamics/AngularVelocity/X"          ;f32  0  
   "PhysicsDynamics/AngularVelocity/Y"          ;f32  0  
-  "PhysicsDynamics/AngularVelocity/Z"          ;f32  -14
+  "PhysicsDynamics/AngularVelocity/Z"          ;f32  -9 
   "PhysicsDynamics/Mass"                       ;f32  600
   "PhysicsDynamics/Force/X"                    ;f32  0  
   "PhysicsDynamics/Force/Y"                    ;f32  0  
