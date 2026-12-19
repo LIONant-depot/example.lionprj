@@ -1,0 +1,46 @@
+
+[ EntityInfo ]
+{ PermanentId:g  nComponents:d }
+//-------------  -------------
+       #1              2      
+
+[ ComponentTypes : 2 ]
+{ Guid:G            }
+//-----------------
+  #3D0C567B5D9C79C1
+  #663773C47FA1D0BA
+
+// New Types
+< s32:d u32:g s16:C u16:H s8:c u8:h f32:f f64:F string:s wstring:S u64:G s64:D bool:c full_guid:GG entity:G enum:s >
+
+[ xProperties : 10 ]
+{ Name:s                           Value:?           }
+//-------------------------------  -----------------
+  "LightSun/Color/X"               ;f32  1          
+  "LightSun/Color/Y"               ;f32  0.839999974
+  "LightSun/Color/Z"               ;f32  0.660000026
+  "LightSun/Intensity"             ;f32  4          
+  "LightSun/CastShadows"           ;bool 1          
+  "LightSun/ShadowTileSize"        ;f32  4          
+  "LightSun/GI"                    ;bool 1          
+  "LightSun/ShadowLevelBlend"      ;f32  0.949999988
+  "LightSun/ShadowDetailDistance"  ;f32  2          
+  "LightSun/SourceAngle"           ;f32  0.400000006
+
+[ xProperties : 14 ]
+{ Name:s                         Value:?             }
+//-----------------------------  -------------------
+  "Transform/Position/X"         ;f32  0            
+  "Transform/Position/Y"         ;f32  10           
+  "Transform/Position/Z"         ;f32  0            
+  "Transform/Rotation/X"         ;f32  -0.217286035 
+  "Transform/Rotation/Y"         ;f32  -0.252185524 
+  "Transform/Rotation/Z"         ;f32  -0.0582216196
+  "Transform/Rotation/W"         ;f32  0.941169202  
+  "Transform/RotationDegrees/X"  ;f32  -26          
+  "Transform/RotationDegrees/Y"  ;f32  -30          
+  "Transform/RotationDegrees/Z"  ;f32  0            
+  "Transform/Scale/X"            ;f32  1            
+  "Transform/Scale/Y"            ;f32  1            
+  "Transform/Scale/Z"            ;f32  1            
+  "Transform/EditorLockScale"    ;bool 0            

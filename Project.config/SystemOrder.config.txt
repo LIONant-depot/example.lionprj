@@ -2,10 +2,10 @@
 // New Types
 < s32:d u32:g s16:C u16:H s8:c u8:h f32:f f64:F string:s wstring:S u64:G s64:D bool:c full_guid:GG enum:s >
 
-[ xProperties : 91 ]
+[ xProperties : 97 ]
 { Name:s                                           Value:?                     }
 //-----------------------------------------------  ---------------------------
-  "SystemOrderConfig/UpdateOrder[]"                ;s64    15                 
+  "SystemOrderConfig/UpdateOrder[]"                ;s64    16                 
   "SystemOrderConfig/UpdateOrder[G:0]/Guid"        ;u64    #FE5EC75487196B0E  
   "SystemOrderConfig/UpdateOrder[G:0]/Name"        ;string "Tick Logger A"    
   "SystemOrderConfig/UpdateOrder[G:0]/Enabled"     ;bool   1                  
@@ -96,3 +96,9 @@
   "SystemOrderConfig/UpdateOrder[G:14]/ParentGuid"  ;u64    #0                 
   "SystemOrderConfig/UpdateOrder[G:14]/Connector"   ;string ""                 
   "SystemOrderConfig/UpdateOrder[G:14]/Placed"      ;bool   0                  
+  "SystemOrderConfig/UpdateOrder[G:15]/Guid"        ;u64    #C4AACE3AD69CF262  
+  "SystemOrderConfig/UpdateOrder[G:15]/Name"        ;string "Lesson Spinner"   
+  "SystemOrderConfig/UpdateOrder[G:15]/Enabled"     ;bool   1                  
+  "SystemOrderConfig/UpdateOrder[G:15]/ParentGuid"  ;u64    #0                 
+  "SystemOrderConfig/UpdateOrder[G:15]/Connector"   ;string ""                 
+  "SystemOrderConfig/UpdateOrder[G:15]/Placed"      ;bool   1                  

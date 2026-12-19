@@ -8,9 +8,31 @@ game is put together in xLION: assets, prefabs, physics, a script module and a l
   libraries they use (`Cache/dependencies`). See xLION's `documentation/getting_started.md`.
 * **Opening it:** start the editor (`xLION.exe`); with no project named it opens this one. The first open compiles every asset
   into `Cache/`, which takes a while; later opens only compile what changed.
-* **What is in it today:** one small game, Soccer (below), and the engine's default materials, textures and font.
+* **What is in it:** a showcase the editor opens first, four lessons, four zoos, a physics gym and one small game (Soccer) -
+  the table below. Everything is made of the engine's own components: open any Level and select anything to see how it is made.
 * **Assets:** only assets anyone may use (public domain, an open font licence, or LIONant's own under MIT). Each one is listed,
   with its source and licence, in [ASSETS_LICENSES.md](ASSETS_LICENSES.md).
+
+## Where to start
+
+The editor opens the **Showcase** when it opens this project (`Project.config/Editor.config.txt`, `StartLevel`). The others are in the
+Asset Browser; double-click a Level to open it, press **Play** (F5) to run it, **Stop** to go back to how it was.
+
+| Folder | Level | What it shows |
+| --- | --- | --- |
+| `Showcase` | **Showcase** | A sunset gallery: physically based materials, global illumination, reflections; on Play a wrecking ball smashes a pyramid of crates. |
+| `Tutorials` | **Lesson 1 - A Lit Scene** | Moving the camera, the sun, the sky, point and spot lights, shadows and bounced light (GI); a ball rolls through on Play. |
+| `Tutorials` | **Lesson 2 - Physics** | Dynamic bodies, colliders and physics materials: ice against a rough ramp, a bouncy pad, a row of dominoes. |
+| `Tutorials` | **Lesson 3 - A Small Script** | A script module of 40 lines of C++ (`Lesson3Spinners`): a component (`Spinner`), a system that turns and floats what has it; edit it, Play again. |
+| `Tutorials` | **Lesson 4 - Prefabs and Materials** | A `Lantern` prefab (a post, a globe, a light), its instances, an override on one, a variant (`Blue Lantern`); material instances. |
+| `Zoos` | **Material Zoo** | Roughness and metal sweeps and every material instance of the project, side by side. |
+| `Zoos` | **Light Zoo** | At night: coloured point lights, spot lights (inner and outer angle), point-light shadows, an emissive panel lighting its corner. |
+| `Zoos` | **Physics Zoo** | Joints: pendulums (spherical), a motor (revolute), a lift (prismatic with limits), springs, a weld that breaks; mass. |
+| `Zoos` | **Text Zoo** | The Text component: orientation, alignment, wrapping, size (world and screen), depth, opacity. |
+| `Gyms` | **Physics Gym** | A sandbox: a brick wall of 84 bodies, bowling, a seesaw, a ball run and a tower. In Play, B fires a box at the mouse and H drags a body. |
+| `Soccer` | **Soccer** | A complete small game (below). |
+
+In Play: hold the right mouse button and move to look, W A S D to fly while it is held, the wheel to zoom.
 
 ## Soccer: a small game made with the editor
 

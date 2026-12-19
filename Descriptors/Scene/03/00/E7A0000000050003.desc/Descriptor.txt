@@ -1,0 +1,263 @@
+
+[ DescriptorVersion ]
+{ Major:d  Minor:d }
+//-------  -------
+     1        0   
+
+// New Types
+< s32:d u32:g s16:C u16:H s8:c u8:h f32:f f64:F string:s wstring:S u64:G s64:D bool:c full_guid:GG enum:s >
+
+[ xProperties : 251 ]
+{ Name:s                        Value:?   }
+//----------------------------  ---------
+  "Scene/ParentScenes[]"        ;s64 0   
+  "Scene/ExternalRefs[]"        ;s64 0   
+  "Scene/ActiveEntities[]"      ;s64 82  
+  "Scene/ActiveEntities[G:0]"   ;u64 #1  
+  "Scene/ActiveEntities[G:1]"   ;u64 #2  
+  "Scene/ActiveEntities[G:2]"   ;u64 #3  
+  "Scene/ActiveEntities[G:3]"   ;u64 #100
+  "Scene/ActiveEntities[G:4]"   ;u64 #101
+  "Scene/ActiveEntities[G:5]"   ;u64 #110
+  "Scene/ActiveEntities[G:6]"   ;u64 #111
+  "Scene/ActiveEntities[G:7]"   ;u64 #112
+  "Scene/ActiveEntities[G:8]"   ;u64 #113
+  "Scene/ActiveEntities[G:9]"   ;u64 #114
+  "Scene/ActiveEntities[G:10]"  ;u64 #115
+  "Scene/ActiveEntities[G:11]"  ;u64 #120
+  "Scene/ActiveEntities[G:12]"  ;u64 #121
+  "Scene/ActiveEntities[G:13]"  ;u64 #122
+  "Scene/ActiveEntities[G:14]"  ;u64 #123
+  "Scene/ActiveEntities[G:15]"  ;u64 #124
+  "Scene/ActiveEntities[G:16]"  ;u64 #125
+  "Scene/ActiveEntities[G:17]"  ;u64 #140
+  "Scene/ActiveEntities[G:18]"  ;u64 #141
+  "Scene/ActiveEntities[G:19]"  ;u64 #142
+  "Scene/ActiveEntities[G:20]"  ;u64 #143
+  "Scene/ActiveEntities[G:21]"  ;u64 #144
+  "Scene/ActiveEntities[G:22]"  ;u64 #145
+  "Scene/ActiveEntities[G:23]"  ;u64 #146
+  "Scene/ActiveEntities[G:24]"  ;u64 #147
+  "Scene/ActiveEntities[G:25]"  ;u64 #148
+  "Scene/ActiveEntities[G:26]"  ;u64 #149
+  "Scene/ActiveEntities[G:27]"  ;u64 #14A
+  "Scene/ActiveEntities[G:28]"  ;u64 #14B
+  "Scene/ActiveEntities[G:29]"  ;u64 #160
+  "Scene/ActiveEntities[G:30]"  ;u64 #200
+  "Scene/ActiveEntities[G:31]"  ;u64 #201
+  "Scene/ActiveEntities[G:32]"  ;u64 #202
+  "Scene/ActiveEntities[G:33]"  ;u64 #203
+  "Scene/ActiveEntities[G:34]"  ;u64 #204
+  "Scene/ActiveEntities[G:35]"  ;u64 #205
+  "Scene/ActiveEntities[G:36]"  ;u64 #210
+  "Scene/ActiveEntities[G:37]"  ;u64 #211
+  "Scene/ActiveEntities[G:38]"  ;u64 #212
+  "Scene/ActiveEntities[G:39]"  ;u64 #213
+  "Scene/ActiveEntities[G:40]"  ;u64 #214
+  "Scene/ActiveEntities[G:41]"  ;u64 #215
+  "Scene/ActiveEntities[G:42]"  ;u64 #240
+  "Scene/ActiveEntities[G:43]"  ;u64 #241
+  "Scene/ActiveEntities[G:44]"  ;u64 #242
+  "Scene/ActiveEntities[G:45]"  ;u64 #243
+  "Scene/ActiveEntities[G:46]"  ;u64 #244
+  "Scene/ActiveEntities[G:47]"  ;u64 #245
+  "Scene/ActiveEntities[G:48]"  ;u64 #246
+  "Scene/ActiveEntities[G:49]"  ;u64 #247
+  "Scene/ActiveEntities[G:50]"  ;u64 #248
+  "Scene/ActiveEntities[G:51]"  ;u64 #249
+  "Scene/ActiveEntities[G:52]"  ;u64 #24A
+  "Scene/ActiveEntities[G:53]"  ;u64 #24B
+  "Scene/ActiveEntities[G:54]"  ;u64 #300
+  "Scene/ActiveEntities[G:55]"  ;u64 #301
+  "Scene/ActiveEntities[G:56]"  ;u64 #302
+  "Scene/ActiveEntities[G:57]"  ;u64 #303
+  "Scene/ActiveEntities[G:58]"  ;u64 #304
+  "Scene/ActiveEntities[G:59]"  ;u64 #305
+  "Scene/ActiveEntities[G:60]"  ;u64 #310
+  "Scene/ActiveEntities[G:61]"    ;u64    #311                  
+  "Scene/ActiveEntities[G:62]"    ;u64    #312                  
+  "Scene/ActiveEntities[G:63]"    ;u64    #313                  
+  "Scene/ActiveEntities[G:64]"    ;u64    #314                  
+  "Scene/ActiveEntities[G:65]"    ;u64    #315                  
+  "Scene/ActiveEntities[G:66]"    ;u64    #320                  
+  "Scene/ActiveEntities[G:67]"    ;u64    #321                  
+  "Scene/ActiveEntities[G:68]"    ;u64    #340                  
+  "Scene/ActiveEntities[G:69]"    ;u64    #341                  
+  "Scene/ActiveEntities[G:70]"    ;u64    #342                  
+  "Scene/ActiveEntities[G:71]"    ;u64    #343                  
+  "Scene/ActiveEntities[G:72]"    ;u64    #344                  
+  "Scene/ActiveEntities[G:73]"    ;u64    #345                  
+  "Scene/ActiveEntities[G:74]"    ;u64    #346                  
+  "Scene/ActiveEntities[G:75]"    ;u64    #347                  
+  "Scene/ActiveEntities[G:76]"    ;u64    #348                  
+  "Scene/ActiveEntities[G:77]"    ;u64    #349                  
+  "Scene/ActiveEntities[G:78]"    ;u64    #34A                  
+  "Scene/ActiveEntities[G:79]"    ;u64    #34B                  
+  "Scene/ActiveEntities[G:80]"    ;u64    #400                  
+  "Scene/ActiveEntities[G:81]"    ;u64    #401                  
+  "Scene/Folders[]"               ;s64    0                     
+  "Scene/EntityNames[]"           ;s64    82                    
+  "Scene/EntityNames[G:0]/Id"     ;u64    #1                    
+  "Scene/EntityNames[G:0]/Name"   ;string "Sun"                 
+  "Scene/EntityNames[G:1]/Id"     ;u64    #2                    
+  "Scene/EntityNames[G:1]/Name"   ;string "Environment"         
+  "Scene/EntityNames[G:2]/Id"     ;u64    #3                    
+  "Scene/EntityNames[G:2]/Name"   ;string "Sky"                 
+  "Scene/EntityNames[G:3]/Id"     ;u64    #100                  
+  "Scene/EntityNames[G:3]/Name"   ;string "Floor"               
+  "Scene/EntityNames[G:4]/Id"     ;u64    #101                  
+  "Scene/EntityNames[G:4]/Name"   ;string "Floor Collider"      
+  "Scene/EntityNames[G:5]/Id"     ;u64    #110                  
+  "Scene/EntityNames[G:5]/Name"   ;string "Dielectric Rough 0.0"
+  "Scene/EntityNames[G:6]/Id"     ;u64    #111                  
+  "Scene/EntityNames[G:6]/Name"   ;string "Dielectric Rough 0.2"
+  "Scene/EntityNames[G:7]/Id"     ;u64    #112                  
+  "Scene/EntityNames[G:7]/Name"   ;string "Dielectric Rough 0.4"
+  "Scene/EntityNames[G:8]/Id"     ;u64    #113                  
+  "Scene/EntityNames[G:8]/Name"   ;string "Dielectric Rough 0.6"
+  "Scene/EntityNames[G:9]/Id"     ;u64    #114                  
+  "Scene/EntityNames[G:9]/Name"   ;string "Dielectric Rough 0.8"
+  "Scene/EntityNames[G:10]/Id"    ;u64    #115                  
+  "Scene/EntityNames[G:10]/Name"  ;string "Dielectric Rough 1.0"
+  "Scene/EntityNames[G:11]/Id"    ;u64    #120                  
+  "Scene/EntityNames[G:11]/Name"  ;string "Metal Rough 0.0"     
+  "Scene/EntityNames[G:12]/Id"    ;u64    #121                  
+  "Scene/EntityNames[G:12]/Name"  ;string "Metal Rough 0.2"     
+  "Scene/EntityNames[G:13]/Id"    ;u64    #122                  
+  "Scene/EntityNames[G:13]/Name"  ;string "Metal Rough 0.4"     
+  "Scene/EntityNames[G:14]/Id"    ;u64    #123                  
+  "Scene/EntityNames[G:14]/Name"  ;string "Metal Rough 0.6"     
+  "Scene/EntityNames[G:15]/Id"    ;u64    #124                  
+  "Scene/EntityNames[G:15]/Name"  ;string "Metal Rough 0.8"     
+  "Scene/EntityNames[G:16]/Id"    ;u64    #125                  
+  "Scene/EntityNames[G:16]/Name"  ;string "Metal Rough 1.0"     
+  "Scene/EntityNames[G:17]/Id"    ;u64    #140                  
+  "Scene/EntityNames[G:17]/Name"  ;string "Gold"                
+  "Scene/EntityNames[G:18]/Id"    ;u64    #141                  
+  "Scene/EntityNames[G:18]/Name"  ;string "Copper"              
+  "Scene/EntityNames[G:19]/Id"    ;u64    #142                  
+  "Scene/EntityNames[G:19]/Name"  ;string "Brass"               
+  "Scene/EntityNames[G:20]/Id"    ;u64    #143                  
+  "Scene/EntityNames[G:20]/Name"  ;string "Chrome"              
+  "Scene/EntityNames[G:21]/Id"    ;u64    #144                  
+  "Scene/EntityNames[G:21]/Name"  ;string "Red Lacquer"         
+  "Scene/EntityNames[G:22]/Id"    ;u64    #145                  
+  "Scene/EntityNames[G:22]/Name"  ;string "Teal Paint"          
+  "Scene/EntityNames[G:23]/Id"    ;u64    #146                  
+  "Scene/EntityNames[G:23]/Name"  ;string "Orange Paint"        
+  "Scene/EntityNames[G:24]/Id"    ;u64    #147                  
+  "Scene/EntityNames[G:24]/Name"  ;string "Ceramic"             
+  "Scene/EntityNames[G:25]/Id"    ;u64    #148                  
+  "Scene/EntityNames[G:25]/Name"  ;string "Marble"              
+  "Scene/EntityNames[G:26]/Id"    ;u64    #149                  
+  "Scene/EntityNames[G:26]/Name"  ;string "Walnut"              
+  "Scene/EntityNames[G:27]/Id"    ;u64    #14A                  
+  "Scene/EntityNames[G:27]/Name"  ;string "Rubber"              
+  "Scene/EntityNames[G:28]/Id"    ;u64    #14B                  
+  "Scene/EntityNames[G:28]/Name"  ;string "Lantern Glow"        
+  "Scene/EntityNames[G:29]/Id"    ;u64    #160                  
+  "Scene/EntityNames[G:29]/Name"  ;string "Knot"                
+  "Scene/EntityNames[G:30]/Id"    ;u64    #200                  
+  "Scene/EntityNames[G:30]/Name"  ;string "Dielectric Plinth 1" 
+  "Scene/EntityNames[G:31]/Id"    ;u64    #201                  
+  "Scene/EntityNames[G:31]/Name"  ;string "Dielectric Plinth 2" 
+  "Scene/EntityNames[G:32]/Id"    ;u64    #202                  
+  "Scene/EntityNames[G:32]/Name"  ;string "Dielectric Plinth 3" 
+  "Scene/EntityNames[G:33]/Id"    ;u64    #203                  
+  "Scene/EntityNames[G:33]/Name"  ;string "Dielectric Plinth 4" 
+  "Scene/EntityNames[G:34]/Id"    ;u64    #204                  
+  "Scene/EntityNames[G:34]/Name"  ;string "Dielectric Plinth 5" 
+  "Scene/EntityNames[G:35]/Id"    ;u64    #205                  
+  "Scene/EntityNames[G:35]/Name"  ;string "Dielectric Plinth 6" 
+  "Scene/EntityNames[G:36]/Id"    ;u64    #210                  
+  "Scene/EntityNames[G:36]/Name"  ;string "Metal Plinth 1"      
+  "Scene/EntityNames[G:37]/Id"    ;u64    #211                  
+  "Scene/EntityNames[G:37]/Name"  ;string "Metal Plinth 2"      
+  "Scene/EntityNames[G:38]/Id"    ;u64    #212                  
+  "Scene/EntityNames[G:38]/Name"  ;string "Metal Plinth 3"      
+  "Scene/EntityNames[G:39]/Id"    ;u64    #213                  
+  "Scene/EntityNames[G:39]/Name"  ;string "Metal Plinth 4"      
+  "Scene/EntityNames[G:40]/Id"    ;u64    #214                  
+  "Scene/EntityNames[G:40]/Name"  ;string "Metal Plinth 5"      
+  "Scene/EntityNames[G:41]/Id"    ;u64    #215                  
+  "Scene/EntityNames[G:41]/Name"  ;string "Metal Plinth 6"      
+  "Scene/EntityNames[G:42]/Id"    ;u64    #240                  
+  "Scene/EntityNames[G:42]/Name"  ;string "Plinth Gold"         
+  "Scene/EntityNames[G:43]/Id"    ;u64    #241                  
+  "Scene/EntityNames[G:43]/Name"  ;string "Plinth Copper"       
+  "Scene/EntityNames[G:44]/Id"    ;u64    #242                  
+  "Scene/EntityNames[G:44]/Name"  ;string "Plinth Brass"        
+  "Scene/EntityNames[G:45]/Id"    ;u64    #243                  
+  "Scene/EntityNames[G:45]/Name"  ;string "Plinth Chrome"       
+  "Scene/EntityNames[G:46]/Id"    ;u64    #244                  
+  "Scene/EntityNames[G:46]/Name"  ;string "Plinth Red Lacquer"  
+  "Scene/EntityNames[G:47]/Id"    ;u64    #245                  
+  "Scene/EntityNames[G:47]/Name"  ;string "Plinth Teal Paint"   
+  "Scene/EntityNames[G:48]/Id"    ;u64    #246                  
+  "Scene/EntityNames[G:48]/Name"  ;string "Plinth Orange Paint" 
+  "Scene/EntityNames[G:49]/Id"    ;u64    #247                  
+  "Scene/EntityNames[G:49]/Name"  ;string "Plinth Ceramic"      
+  "Scene/EntityNames[G:50]/Id"    ;u64    #248                  
+  "Scene/EntityNames[G:50]/Name"  ;string "Plinth Marble"       
+  "Scene/EntityNames[G:51]/Id"    ;u64    #249                  
+  "Scene/EntityNames[G:51]/Name"  ;string "Plinth Walnut"       
+  "Scene/EntityNames[G:52]/Id"    ;u64    #24A                  
+  "Scene/EntityNames[G:52]/Name"  ;string "Plinth Rubber"       
+  "Scene/EntityNames[G:53]/Id"    ;u64    #24B                  
+  "Scene/EntityNames[G:53]/Name"  ;string "Plinth Lantern Glow" 
+  "Scene/EntityNames[G:54]/Id"    ;u64    #300                  
+  "Scene/EntityNames[G:54]/Name"  ;string "Dielectric Label 1"  
+  "Scene/EntityNames[G:55]/Id"    ;u64    #301                  
+  "Scene/EntityNames[G:55]/Name"  ;string "Dielectric Label 2"  
+  "Scene/EntityNames[G:56]/Id"    ;u64    #302                  
+  "Scene/EntityNames[G:56]/Name"  ;string "Dielectric Label 3"  
+  "Scene/EntityNames[G:57]/Id"    ;u64    #303                  
+  "Scene/EntityNames[G:57]/Name"  ;string "Dielectric Label 4"  
+  "Scene/EntityNames[G:58]/Id"    ;u64    #304                  
+  "Scene/EntityNames[G:58]/Name"  ;string "Dielectric Label 5"  
+  "Scene/EntityNames[G:59]/Id"    ;u64    #305                  
+  "Scene/EntityNames[G:59]/Name"  ;string "Dielectric Label 6"  
+  "Scene/EntityNames[G:60]/Id"    ;u64    #310                  
+  "Scene/EntityNames[G:60]/Name"  ;string "Metal Label 1"       
+  "Scene/EntityNames[G:61]/Id"    ;u64    #311                  
+  "Scene/EntityNames[G:61]/Name"  ;string "Metal Label 2"       
+  "Scene/EntityNames[G:62]/Id"    ;u64    #312                  
+  "Scene/EntityNames[G:62]/Name"  ;string "Metal Label 3"       
+  "Scene/EntityNames[G:63]/Id"    ;u64    #313                  
+  "Scene/EntityNames[G:63]/Name"  ;string "Metal Label 4"       
+  "Scene/EntityNames[G:64]/Id"    ;u64    #314                  
+  "Scene/EntityNames[G:64]/Name"  ;string "Metal Label 5"       
+  "Scene/EntityNames[G:65]/Id"    ;u64    #315                  
+  "Scene/EntityNames[G:65]/Name"  ;string "Metal Label 6"       
+  "Scene/EntityNames[G:66]/Id"    ;u64    #320                  
+  "Scene/EntityNames[G:66]/Name"  ;string "Dielectric Row"      
+  "Scene/EntityNames[G:67]/Id"    ;u64    #321                  
+  "Scene/EntityNames[G:67]/Name"  ;string "Metal Row"           
+  "Scene/EntityNames[G:68]/Id"    ;u64    #340                  
+  "Scene/EntityNames[G:68]/Name"  ;string "Label Gold"          
+  "Scene/EntityNames[G:69]/Id"    ;u64    #341                  
+  "Scene/EntityNames[G:69]/Name"  ;string "Label Copper"        
+  "Scene/EntityNames[G:70]/Id"    ;u64    #342                  
+  "Scene/EntityNames[G:70]/Name"  ;string "Label Brass"         
+  "Scene/EntityNames[G:71]/Id"    ;u64    #343                  
+  "Scene/EntityNames[G:71]/Name"  ;string "Label Chrome"        
+  "Scene/EntityNames[G:72]/Id"    ;u64    #344                  
+  "Scene/EntityNames[G:72]/Name"  ;string "Label Red Lacquer"   
+  "Scene/EntityNames[G:73]/Id"    ;u64    #345                  
+  "Scene/EntityNames[G:73]/Name"  ;string "Label Teal Paint"    
+  "Scene/EntityNames[G:74]/Id"    ;u64    #346                  
+  "Scene/EntityNames[G:74]/Name"  ;string "Label Orange Paint"  
+  "Scene/EntityNames[G:75]/Id"    ;u64    #347                  
+  "Scene/EntityNames[G:75]/Name"  ;string "Label Ceramic"       
+  "Scene/EntityNames[G:76]/Id"    ;u64    #348                  
+  "Scene/EntityNames[G:76]/Name"  ;string "Label Marble"        
+  "Scene/EntityNames[G:77]/Id"    ;u64    #349                  
+  "Scene/EntityNames[G:77]/Name"  ;string "Label Walnut"        
+  "Scene/EntityNames[G:78]/Id"    ;u64    #34A                  
+  "Scene/EntityNames[G:78]/Name"  ;string "Label Rubber"        
+  "Scene/EntityNames[G:79]/Id"    ;u64    #34B                  
+  "Scene/EntityNames[G:79]/Name"  ;string "Label Lantern Glow"  
+  "Scene/EntityNames[G:80]/Id"    ;u64    #400                  
+  "Scene/EntityNames[G:80]/Name"  ;string "Title"               
+  "Scene/EntityNames[G:81]/Id"    ;u64    #401                  
+  "Scene/EntityNames[G:81]/Name"  ;string "Sub"                 

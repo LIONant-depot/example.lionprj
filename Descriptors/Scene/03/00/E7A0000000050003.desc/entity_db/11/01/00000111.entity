@@ -1,0 +1,42 @@
+
+[ EntityInfo ]
+{ PermanentId:g  nComponents:d }
+//-------------  -------------
+      #111             2      
+
+[ ComponentTypes : 2 ]
+{ Guid:G            }
+//-----------------
+  #3478FF1169E53A3D
+  #663773C47FA1D0BA
+
+// New Types
+< s32:d u32:g s16:C u16:H s8:c u8:h f32:f f64:F string:s wstring:S u64:G s64:D bool:c full_guid:GG entity:G enum:s >
+
+[ xProperties : 6 ]
+{ Name:s                              Value:?                                        }
+//----------------------------------  ----------------------------------------------
+  "Mesh/Geom"                         ;full_guid #E7A0000000001005 #E5359948C52D26D1
+  "Mesh/GIRole"                       ;enum      "ASSET"                            
+  "Mesh/Override Materials"           ;bool      1                                  
+  "Mesh/Slots[]"                      ;s64       1                                  
+  "Mesh/Slots[G:0]/MaterialOverride"  ;full_guid #E7A0000000003103 #B673C5DA4A4A70AD
+  "Mesh/Slots[G:0]/Overrides[]"       ;s64       0                                  
+
+[ xProperties : 14 ]
+{ Name:s                         Value:?           }
+//-----------------------------  -----------------
+  "Transform/Position/X"         ;f32  -2.70000005
+  "Transform/Position/Y"         ;f32  1.04999995 
+  "Transform/Position/Z"         ;f32  2.4000001  
+  "Transform/Rotation/X"         ;f32  0          
+  "Transform/Rotation/Y"         ;f32  0          
+  "Transform/Rotation/Z"         ;f32  0          
+  "Transform/Rotation/W"         ;f32  1          
+  "Transform/RotationDegrees/X"  ;f32  0          
+  "Transform/RotationDegrees/Y"  ;f32  0          
+  "Transform/RotationDegrees/Z"  ;f32  0          
+  "Transform/Scale/X"            ;f32  1.29999995 
+  "Transform/Scale/Y"            ;f32  1.29999995 
+  "Transform/Scale/Z"            ;f32  1.29999995 
+  "Transform/EditorLockScale"    ;bool 0          

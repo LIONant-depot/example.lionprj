@@ -1,0 +1,131 @@
+
+[ DescriptorVersion ]
+{ Major:d  Minor:d }
+//-------  -------
+     1        0   
+
+// New Types
+< s32:d u32:g s16:C u16:H s8:c u8:h f32:f f64:F string:s wstring:S u64:G s64:D bool:c full_guid:GG enum:s >
+
+[ xProperties : 119 ]
+{ Name:s                         Value:?                   }
+//-----------------------------  -------------------------
+  "Scene/ParentScenes[]"         ;s64    0                
+  "Scene/ExternalRefs[]"         ;s64    0                
+  "Scene/ActiveEntities[]"       ;s64    38               
+  "Scene/ActiveEntities[G:0]"    ;u64    #1               
+  "Scene/ActiveEntities[G:1]"    ;u64    #2               
+  "Scene/ActiveEntities[G:2]"    ;u64    #3               
+  "Scene/ActiveEntities[G:3]"    ;u64    #100             
+  "Scene/ActiveEntities[G:4]"    ;u64    #101             
+  "Scene/ActiveEntities[G:5]"    ;u64    #110             
+  "Scene/ActiveEntities[G:6]"    ;u64    #111             
+  "Scene/ActiveEntities[G:7]"    ;u64    #112             
+  "Scene/ActiveEntities[G:8]"    ;u64    #113             
+  "Scene/ActiveEntities[G:9]"    ;u64    #11F             
+  "Scene/ActiveEntities[G:10]"   ;u64    #120             
+  "Scene/ActiveEntities[G:11]"   ;u64    #121             
+  "Scene/ActiveEntities[G:12]"   ;u64    #122             
+  "Scene/ActiveEntities[G:13]"   ;u64    #123             
+  "Scene/ActiveEntities[G:14]"   ;u64    #124             
+  "Scene/ActiveEntities[G:15]"   ;u64    #125             
+  "Scene/ActiveEntities[G:16]"   ;u64    #126             
+  "Scene/ActiveEntities[G:17]"   ;u64    #12F             
+  "Scene/ActiveEntities[G:18]"   ;u64    #130             
+  "Scene/ActiveEntities[G:19]"   ;u64    #131             
+  "Scene/ActiveEntities[G:20]"   ;u64    #13F             
+  "Scene/ActiveEntities[G:21]"   ;u64    #140             
+  "Scene/ActiveEntities[G:22]"   ;u64    #141             
+  "Scene/ActiveEntities[G:23]"   ;u64    #142             
+  "Scene/ActiveEntities[G:24]"   ;u64    #14F             
+  "Scene/ActiveEntities[G:25]"   ;u64    #150             
+  "Scene/ActiveEntities[G:26]"   ;u64    #151             
+  "Scene/ActiveEntities[G:27]"   ;u64    #15F             
+  "Scene/ActiveEntities[G:28]"   ;u64    #160             
+  "Scene/ActiveEntities[G:29]"   ;u64    #161             
+  "Scene/ActiveEntities[G:30]"   ;u64    #162             
+  "Scene/ActiveEntities[G:31]"   ;u64    #163             
+  "Scene/ActiveEntities[G:32]"   ;u64    #164             
+  "Scene/ActiveEntities[G:33]"   ;u64    #165             
+  "Scene/ActiveEntities[G:34]"   ;u64    #166             
+  "Scene/ActiveEntities[G:35]"   ;u64    #16F             
+  "Scene/ActiveEntities[G:36]"   ;u64    #200             
+  "Scene/ActiveEntities[G:37]"   ;u64    #201             
+  "Scene/Folders[]"              ;s64    0                
+  "Scene/EntityNames[]"          ;s64    38               
+  "Scene/EntityNames[G:0]/Id"    ;u64    #1               
+  "Scene/EntityNames[G:0]/Name"  ;string "Sun"            
+  "Scene/EntityNames[G:1]/Id"    ;u64    #2               
+  "Scene/EntityNames[G:1]/Name"  ;string "Environment"    
+  "Scene/EntityNames[G:2]/Id"    ;u64    #3               
+  "Scene/EntityNames[G:2]/Name"  ;string "Sky"            
+  "Scene/EntityNames[G:3]/Id"    ;u64    #100             
+  "Scene/EntityNames[G:3]/Name"  ;string "Floor"          
+  "Scene/EntityNames[G:4]/Id"    ;u64    #101             
+  "Scene/EntityNames[G:4]/Name"  ;string "Floor Collider" 
+  "Scene/EntityNames[G:5]/Id"    ;u64    #110             
+  "Scene/EntityNames[G:5]/Name"  ;string "Pendulum Beam"  
+  "Scene/EntityNames[G:6]/Id"    ;u64    #111             
+  "Scene/EntityNames[G:6]/Name"  ;string "Pendulum 1"     
+  "Scene/EntityNames[G:7]/Id"    ;u64    #112             
+  "Scene/EntityNames[G:7]/Name"  ;string "Pendulum 2"     
+  "Scene/EntityNames[G:8]/Id"    ;u64    #113             
+  "Scene/EntityNames[G:8]/Name"  ;string "Pendulum 3"     
+  "Scene/EntityNames[G:9]/Id"    ;u64    #11F             
+  "Scene/EntityNames[G:9]/Name"  ;string "Label Pendulums"
+  "Scene/EntityNames[G:10]/Id"   ;u64    #120             
+  "Scene/EntityNames[G:10]/Name"  ;string "Paddle"          
+  "Scene/EntityNames[G:11]/Id"    ;u64    #121              
+  "Scene/EntityNames[G:11]/Name"  ;string "Swept Crate 1"   
+  "Scene/EntityNames[G:12]/Id"    ;u64    #122              
+  "Scene/EntityNames[G:12]/Name"  ;string "Swept Crate 2"   
+  "Scene/EntityNames[G:13]/Id"    ;u64    #123              
+  "Scene/EntityNames[G:13]/Name"  ;string "Swept Crate 3"   
+  "Scene/EntityNames[G:14]/Id"    ;u64    #124              
+  "Scene/EntityNames[G:14]/Name"  ;string "Swept Crate 4"   
+  "Scene/EntityNames[G:15]/Id"    ;u64    #125              
+  "Scene/EntityNames[G:15]/Name"  ;string "Swept Crate 5"   
+  "Scene/EntityNames[G:16]/Id"    ;u64    #126              
+  "Scene/EntityNames[G:16]/Name"  ;string "Swept Crate 6"   
+  "Scene/EntityNames[G:17]/Id"    ;u64    #12F              
+  "Scene/EntityNames[G:17]/Name"  ;string "Label Motor"     
+  "Scene/EntityNames[G:18]/Id"    ;u64    #130              
+  "Scene/EntityNames[G:18]/Name"  ;string "Lift"            
+  "Scene/EntityNames[G:19]/Id"    ;u64    #131              
+  "Scene/EntityNames[G:19]/Name"  ;string "Rider"           
+  "Scene/EntityNames[G:20]/Id"    ;u64    #13F              
+  "Scene/EntityNames[G:20]/Name"  ;string "Label Lift"      
+  "Scene/EntityNames[G:21]/Id"    ;u64    #140              
+  "Scene/EntityNames[G:21]/Name"  ;string "Spring 1 Hz"     
+  "Scene/EntityNames[G:22]/Id"    ;u64    #141              
+  "Scene/EntityNames[G:22]/Name"  ;string "Spring 2 Hz"     
+  "Scene/EntityNames[G:23]/Id"    ;u64    #142              
+  "Scene/EntityNames[G:23]/Name"  ;string "Spring 4 Hz"     
+  "Scene/EntityNames[G:24]/Id"    ;u64    #14F              
+  "Scene/EntityNames[G:24]/Name"  ;string "Label Springs"   
+  "Scene/EntityNames[G:25]/Id"    ;u64    #150              
+  "Scene/EntityNames[G:25]/Name"  ;string "Plank"           
+  "Scene/EntityNames[G:26]/Id"    ;u64    #151              
+  "Scene/EntityNames[G:26]/Name"  ;string "Heavy Ball"      
+  "Scene/EntityNames[G:27]/Id"    ;u64    #15F              
+  "Scene/EntityNames[G:27]/Name"  ;string "Label Break"     
+  "Scene/EntityNames[G:28]/Id"    ;u64    #160              
+  "Scene/EntityNames[G:28]/Name"  ;string "Light Ball"      
+  "Scene/EntityNames[G:29]/Id"    ;u64    #161              
+  "Scene/EntityNames[G:29]/Name"  ;string "Heavy Ball 50 kg"
+  "Scene/EntityNames[G:30]/Id"    ;u64    #162              
+  "Scene/EntityNames[G:30]/Name"  ;string "Target 1"        
+  "Scene/EntityNames[G:31]/Id"    ;u64    #163              
+  "Scene/EntityNames[G:31]/Name"  ;string "Target 2"        
+  "Scene/EntityNames[G:32]/Id"    ;u64    #164              
+  "Scene/EntityNames[G:32]/Name"  ;string "Target 3"        
+  "Scene/EntityNames[G:33]/Id"    ;u64    #165              
+  "Scene/EntityNames[G:33]/Name"  ;string "Target 4"        
+  "Scene/EntityNames[G:34]/Id"    ;u64    #166              
+  "Scene/EntityNames[G:34]/Name"  ;string "Target 5"        
+  "Scene/EntityNames[G:35]/Id"    ;u64    #16F              
+  "Scene/EntityNames[G:35]/Name"  ;string "Label Mass"      
+  "Scene/EntityNames[G:36]/Id"    ;u64    #200              
+  "Scene/EntityNames[G:36]/Name"  ;string "Title"           
+  "Scene/EntityNames[G:37]/Id"    ;u64    #201              
+  "Scene/EntityNames[G:37]/Name"  ;string "Sub"             

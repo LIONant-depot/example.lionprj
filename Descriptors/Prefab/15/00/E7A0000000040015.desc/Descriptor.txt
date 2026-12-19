@@ -1,0 +1,25 @@
+
+[ DescriptorVersion ]
+{ Major:d  Minor:d }
+//-------  -------
+     1        0   
+
+// New Types
+< s32:d u32:g s16:C u16:H s8:c u8:h f32:f f64:F string:s wstring:S u64:G s64:D bool:c full_guid:GG enum:s >
+
+[ xProperties : 13 ]
+{ Name:s                          Value:?                         }
+//------------------------------  -------------------------------
+  "Prefab/Root"                   ;u64       #E29C70ED           
+  "Prefab/ActiveEntities[]"       ;s64       3                   
+  "Prefab/ActiveEntities[G:0]"    ;u64       #329C70EF           
+  "Prefab/ActiveEntities[G:1]"    ;u64       #5A9C70E9           
+  "Prefab/ActiveEntities[G:2]"    ;u64       #E29C70ED           
+  "Prefab/EntityNames[]"          ;s64       3                   
+  "Prefab/EntityNames[G:0]/Id"    ;u64       #329C70EF           
+  "Prefab/EntityNames[G:0]/Name"  ;string    "Globe"             
+  "Prefab/EntityNames[G:1]/Id"    ;u64       #5A9C70E9           
+  "Prefab/EntityNames[G:1]/Name"  ;string    "Light"             
+  "Prefab/EntityNames[G:2]/Id"    ;u64       #E29C70ED           
+  "Prefab/EntityNames[G:2]/Name"  ;string    "Lantern"           
+  "Prefab/Game"                   ;full_guid #0 #A3F1D6C0452E9B17

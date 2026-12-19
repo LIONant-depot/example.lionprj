@@ -1,0 +1,12 @@
+
+[ ComponentDeps : 8 ]
+{ Guid:G             Name:s                 Module:G }
+//-----------------  ---------------------  --------
+                 #0  "Entity"                  #0   
+  #117DD63C849E9F05  "Children"                #0   
+  #1558658BEE761A5F  "RootPrefabComponent"     #0   
+  #26E6D2F586FF9411  "Parent"                  #0   
+  #3478FF1169E53A3D  "Mesh"                    #0   
+  #38CA66FD784FB50D  "LightPoint"              #0   
+  #547D782B242B1E38  "PrefabTag"               #0   
+  #663773C47FA1D0BA  "Transform"               #0   

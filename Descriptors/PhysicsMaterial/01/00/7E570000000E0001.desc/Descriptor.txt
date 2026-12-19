@@ -10,6 +10,6 @@
 [ xProperties : 3 ]
 { Name:s                         Value:?        }
 //-----------------------------  --------------
-  "PhysicsMaterial/Friction"     ;f32 #3F19999A
+  "PhysicsMaterial/Friction"     ;f32 #3CA3D70A
   "PhysicsMaterial/Restitution"  ;f32 #0       
   "PhysicsMaterial/Density"      ;f32 #447A0000

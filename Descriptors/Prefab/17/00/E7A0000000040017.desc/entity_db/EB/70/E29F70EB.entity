@@ -1,0 +1,50 @@
+
+[ EntityInfo ]
+{ PermanentId:g  nComponents:d }
+//-------------  -------------
+    #E29F70EB          1      
+
+[ ComponentTypes : 1 ]
+{ Guid:G            }
+//-----------------
+  #A8027BF64F88F583
+
+// New Types
+< s32:d u32:g s16:C u16:H s8:c u8:h f32:f f64:F string:s wstring:S u64:G s64:D bool:c full_guid:GG entity:G enum:s >
+
+[ xProperties : 33 ]
+{ Name:s                                                                       Value:?                                         }
+//---------------------------------------------------------------------------  -----------------------------------------------
+  "EditorPrafabInstance/Prefab"                                                ;full_guid #E7A0000000040015 #16F179B86A628F9D 
+  "EditorPrafabInstance/Components[]"                                          ;s64       3                                   
+  "EditorPrafabInstance/Components[G:0]/ComponentTypeGuid"                     ;u64       #663773C47FA1D0BA                   
+  "EditorPrafabInstance/Components[G:0]/Member[]"                              ;s64       0                                   
+  "EditorPrafabInstance/Components[G:0]/PropertyOverrides[]"                   ;s64       3                                   
+  "EditorPrafabInstance/Components[G:0]/PropertyOverrides[G:0]/PropertyName"   ;string    "Transform/Position/X"              
+  "EditorPrafabInstance/Components[G:0]/PropertyOverrides[G:0]/PropertyValue"  ;string    "3.200000"                          
+  "EditorPrafabInstance/Components[G:0]/PropertyOverrides[G:1]/PropertyName"   ;string    "Transform/Position/Y"              
+  "EditorPrafabInstance/Components[G:0]/PropertyOverrides[G:1]/PropertyValue"  ;string    "0.000000"                          
+  "EditorPrafabInstance/Components[G:0]/PropertyOverrides[G:2]/PropertyName"   ;string    "Transform/Position/Z"              
+  "EditorPrafabInstance/Components[G:0]/PropertyOverrides[G:2]/PropertyValue"  ;string    "-4.000000"                         
+  "EditorPrafabInstance/Components[G:1]/ComponentTypeGuid"                     ;u64       #3478FF1169E53A3D                   
+  "EditorPrafabInstance/Components[G:1]/Member[]"                              ;s64       1                                   
+  "EditorPrafabInstance/Components[G:1]/Member[G:0]"                           ;u64       #329C70EF                           
+  "EditorPrafabInstance/Components[G:1]/PropertyOverrides[]"                   ;s64       1                                   
+  "EditorPrafabInstance/Components[G:1]/PropertyOverrides[G:0]/PropertyName"   ;string    "Mesh/Slots[G:0]/MaterialOverride"  
+  "EditorPrafabInstance/Components[G:1]/PropertyOverrides[G:0]/PropertyValue"  ;string    "E7A000000000301B, B673C5DA4A4A70AD"
+  "EditorPrafabInstance/Components[G:2]/ComponentTypeGuid"                     ;u64       #38CA66FD784FB50D                   
+  "EditorPrafabInstance/Components[G:2]/Member[]"                              ;s64       1                                   
+  "EditorPrafabInstance/Components[G:2]/Member[G:0]"                           ;u64       #5A9C70E9                           
+  "EditorPrafabInstance/Components[G:2]/PropertyOverrides[]"                   ;s64       3                                   
+  "EditorPrafabInstance/Components[G:2]/PropertyOverrides[G:0]/PropertyName"   ;string    "LightPoint/Color/X"                
+  "EditorPrafabInstance/Components[G:2]/PropertyOverrides[G:0]/PropertyValue"  ;string    "0.450000"                          
+  "EditorPrafabInstance/Components[G:2]/PropertyOverrides[G:1]/PropertyName"   ;string    "LightPoint/Color/Y"                
+  "EditorPrafabInstance/Components[G:2]/PropertyOverrides[G:1]/PropertyValue"  ;string    "0.650000"                          
+  "EditorPrafabInstance/Components[G:2]/PropertyOverrides[G:2]/PropertyName"   ;string    "LightPoint/Color/Z"                
+  "EditorPrafabInstance/Components[G:2]/PropertyOverrides[G:2]/PropertyValue"  ;string    "1.000000"                          
+  "EditorPrafabInstance/ComponentDiffs[]"                                      ;s64       1                                   
+  "EditorPrafabInstance/ComponentDiffs[G:0]/ComponentTypeGuid"                 ;u64       #1558658BEE761A5F                   
+  "EditorPrafabInstance/ComponentDiffs[G:0]/Added"                             ;bool      1                                   
+  "EditorPrafabInstance/ComponentDiffs[G:0]/Member[]"                          ;s64       0                                   
+  "EditorPrafabInstance/HierarchyDiffs[]"                                      ;s64       0                                   
+  "EditorPrafabInstance/Format"                                                ;u32       #1                                  

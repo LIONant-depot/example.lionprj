@@ -1,0 +1,46 @@
+
+[ EntityInfo ]
+{ PermanentId:g  nComponents:d }
+//-------------  -------------
+      #121             2      
+
+[ ComponentTypes : 2 ]
+{ Guid:G            }
+//-----------------
+  #663773C47FA1D0BA
+  #A607CEB9BC595944
+
+// New Types
+< s32:d u32:g s16:C u16:H s8:c u8:h f32:f f64:F string:s wstring:S u64:G s64:D bool:c full_guid:GG entity:G enum:s >
+
+[ xProperties : 14 ]
+{ Name:s                         Value:?           }
+//-----------------------------  -----------------
+  "Transform/Position/X"         ;f32  -1         
+  "Transform/Position/Y"         ;f32  4.5999999  
+  "Transform/Position/Z"         ;f32  -3.5       
+  "Transform/Rotation/X"         ;f32  0.42261827 
+  "Transform/Rotation/Y"         ;f32  0          
+  "Transform/Rotation/Z"         ;f32  0          
+  "Transform/Rotation/W"         ;f32  0.906307757
+  "Transform/RotationDegrees/X"  ;f32  50         
+  "Transform/RotationDegrees/Y"  ;f32  0          
+  "Transform/RotationDegrees/Z"  ;f32  0          
+  "Transform/Scale/X"            ;f32  1          
+  "Transform/Scale/Y"            ;f32  1          
+  "Transform/Scale/Z"            ;f32  1          
+  "Transform/EditorLockScale"    ;bool 0          
+
+[ xProperties : 10 ]
+{ Name:s                    Value:?            }
+//------------------------  ------------------
+  "LightSpot/Color/X"       ;f32  1           
+  "LightSpot/Color/Y"       ;f32  0.850000024 
+  "LightSpot/Color/Z"       ;f32  0.649999976 
+  "LightSpot/Intensity"     ;f32  14          
+  "LightSpot/Radius"        ;f32  12          
+  "LightSpot/InnerAngle"    ;f32  0.0500000007
+  "LightSpot/OuterAngle"    ;f32  0.400000006 
+  "LightSpot/CastShadows"   ;bool 1           
+  "LightSpot/GI"            ;bool 1           
+  "LightSpot/SourceRadius"  ;f32  0           
