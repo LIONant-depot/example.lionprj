@@ -1,0 +1,25 @@
+
+[ ComponentDeps : 21 ]
+{ Guid:G             Name:s                    Module:G }
+//-----------------  ------------------------  --------
+                 #0  "Entity"                     #0   
+   #85F88DCAA370B06  "PhysicsColliderBox"         #0   
+   #9BFF98FAB06A400  "CharacterController"        #0   
+  #117DD63C849E9F05  "Children"                   #0   
+  #215C4B24FF0C575A  "Locomotion"                 #0   
+  #26E6D2F586FF9411  "Parent"                     #0   
+  #3478FF1169E53A3D  "Mesh"                       #0   
+  #3C561E6CCC1EE63A  "Text"                       #0   
+  #3CF3880E33E0D190  "Animation"                  #0   
+  #3D0C567B5D9C79C1  "LightSun"                   #0   
+  #3EF27824643D67EA  "PhysicsDynamics"            #0   
+  #4148BF578D263E71  "Environment"                #0   
+  #4F7643DF807F0C51  "Physics"                    #0   
+  #663773C47FA1D0BA  "Transform"                  #0   
+  #6CEC5D3C3907F288  "SkyDome"                    #0   
+  #6EC40BDECA075977  "static"                     #0   
+  #77DF28B87C62ABFF  "PhysicsBodyProperties"      #0   
+  #A9796E2BB77BADA6  "CameraFollow"               #0   
+  #B17052371C9F7064  "PhysicsColliderCapsule"     #0   
+  #E3B47B7275F30E4F  "SkinnedMesh"                #0   
+  #F42E683502B758A5  "RenderTransform"            #0   

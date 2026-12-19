@@ -1,0 +1,16 @@
+
+[ DescriptorVersion ]
+{ Major:d Minor:d }
+//------- -------
+  1       0     
+
+// New Types
+< s32:d u32:g s16:C u16:H s8:c u8:h f32:f f64:F string:s wstring:S u64:G s64:D bool:c full_guid:GG enum:s >
+
+[ xProperties : 4 ]
+{ Name:s Value:? }
+//------------------------ ----------
+ "Skeleton/ImportAsset"    ;wstring "Assets\\Quaternius\\UniversalAnimationLibrary\\UAL1_Standard.glb"
+ "Skeleton/AutoKinds"      ;bool 1
+ "Skeleton/UnknownBones"   ;enum "Keep as Unknown"
+ "Skeleton/DropUnusedRig"  ;bool 0

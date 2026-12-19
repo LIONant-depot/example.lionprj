@@ -1,0 +1,42 @@
+
+[ DescriptorVersion ]
+{ Major:d  Minor:d }
+//-------  -------
+     1        0   
+
+// New Types
+< s32:d u32:g s16:C u16:H s8:c u8:h f32:f f64:F string:s wstring:S u64:G s64:D bool:c full_guid:GG enum:s >
+
+[ xProperties : 30 ]
+{ Name:s                                                          Value:?                                               }
+//--------------------------------------------------------------  -----------------------------------------------------
+  "GeomSkin/ImportAsset"                                          ;wstring   "Assets\\xLIONHumanoid\\xLIONHumanoid.fbx"
+  "GeomSkin/ImportSkeletonAndAnimation"                           ;bool      0                                         
+  "GeomSkin/SkeletonRef"                                          ;full_guid #5B0072423F68668F #F5D3BE1ED860ABF7       
+  "GeomSkin/AnimationRef"                                         ;full_guid #0 #E69E8A8439A9BB1B                      
+  "GeomSkin/bMergeAllMeshes"                                      ;bool      1                                         
+  "GeomSkin/AllMeshesDetails/Name"                                ;string    "xLIONHumanoid"                           
+  "GeomSkin/AllMeshesDetails/LODs[]"                              ;s64       0                                         
+  "GeomSkin/AllMeshesDetails/GenerateLODs"                        ;bool      1                                         
+  "GeomSkin/Merge Group List[]"                                   ;s64       0                                         
+  "GeomSkin/Ungroup Mesh List[]"                                  ;s64       1                                         
+  "GeomSkin/Ungroup Mesh List[G:0]/Node Path"                     ;string    "RootNode/Mannequin"                      
+  "GeomSkin/Ungroup Mesh List[G:0]/Mesh Name"                     ;string    "Mannequin"                               
+  "GeomSkin/Ungroup Mesh List[G:0]/Mesh Details/Name"             ;string    ""                                        
+  "GeomSkin/Ungroup Mesh List[G:0]/Mesh Details/LODs[]"           ;s64       0                                         
+  "GeomSkin/Ungroup Mesh List[G:0]/Mesh Details/GenerateLODs"     ;bool      1                                         
+  "GeomSkin/Deleted List[]"                                       ;s64       0                                         
+  "GeomSkin/MaterialDetailsList[]"                                ;s64       1                                         
+  "GeomSkin/MaterialDetailsList[G:5325334686854576040]/Name"      ;string    "Main"                                    
+  "GeomSkin/MaterialDetailsList[G:5325334686854576040]/RefCount"  ;s32       1                                         
+  "GeomSkin/MaterialDetailsList[G:5325334686854576040]/Instance"  ;full_guid #CE4E4C7F1DFAC987 #B673C5DA4A4A70AD       
+  "GeomSkin/ImportMaterials/bImport"                              ;bool      1                                         
+  "GeomSkin/ImportMaterials/Material"                             ;full_guid #8D45F86DC5F2C003 #8B3C028882EA813D       
+  "GeomSkin/ImportMaterials/AlphaTest"                            ;full_guid #FF22104E737E58EB #8B3C028882EA813D       
+  "GeomSkin/ImportMaterials/Translucent"                          ;full_guid #196760506F8C3095 #8B3C028882EA813D       
+  "GeomSkin/ImportMaterials/AlbedoCompression"                    ;enum      "RGB_BC1"                                 
+  "GeomSkin/ImportMaterials/AlbedoAlphaCompression"               ;enum      "RGBA_BC7"                                
+  "GeomSkin/ImportMaterials/NormalCompression"                    ;enum      "RG_BC5"                                  
+  "GeomSkin/ImportMaterials/Flip Y for normals"                   ;bool      0                                         
+  "GeomSkin/ImportMaterials/Normalize normals"                    ;bool      1                                         
+  "GeomSkin/ImportMaterials/ORMECompression"                      ;enum      "RGBA_BC7"                                

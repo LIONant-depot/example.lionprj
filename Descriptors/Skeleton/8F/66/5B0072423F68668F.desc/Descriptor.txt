@@ -1,0 +1,172 @@
+
+[ DescriptorVersion ]
+{ Major:d  Minor:d }
+//-------  -------
+     1        1   
+
+// New Types
+< s32:d u32:g s16:C u16:H s8:c u8:h f32:f f64:F string:s wstring:S u64:G s64:D bool:c full_guid:GG enum:s >
+
+[ xProperties : 100 ]
+{ Name:s                                        Value:?                                               }
+//--------------------------------------------  -----------------------------------------------------
+  "Skeleton/ImportAsset"                        ;wstring   "Assets\\xLIONHumanoid\\xLIONHumanoid.fbx"
+  "Skeleton/AnimationAsset"                     ;wstring   ""                                        
+  "Skeleton/PreTransform/Scale/X"               ;f32       #3C23D70A                                 
+  "Skeleton/PreTransform/Scale/Y"               ;f32       #3C23D70A                                 
+  "Skeleton/PreTransform/Scale/Z"               ;f32       #3C23D70A                                 
+  "Skeleton/PreTransform/EditorLockScale"       ;bool      1                                         
+  "Skeleton/PreTransform/Rotation/X"            ;f32       #0                                        
+  "Skeleton/PreTransform/Rotation/Y"            ;f32       #0                                        
+  "Skeleton/PreTransform/Rotation/Z"            ;f32       #0                                        
+  "Skeleton/PreTransform/Translation/X"         ;f32       #0                                        
+  "Skeleton/PreTransform/Translation/Y"         ;f32       #0                                        
+  "Skeleton/PreTransform/Translation/Z"         ;f32       #0                                        
+  "Skeleton/PostTransform/Scale/X"              ;f32       #3F800000                                 
+  "Skeleton/PostTransform/Scale/Y"              ;f32       #3F800000                                 
+  "Skeleton/PostTransform/Scale/Z"              ;f32       #3F800000                                 
+  "Skeleton/PostTransform/EditorLockScale"      ;bool      1                                         
+  "Skeleton/PostTransform/Rotation/X"           ;f32       #0                                        
+  "Skeleton/PostTransform/Rotation/Y"           ;f32       #0                                        
+  "Skeleton/PostTransform/Rotation/Z"           ;f32       #0                                        
+  "Skeleton/PostTransform/Translation/X"        ;f32       #0                                        
+  "Skeleton/PostTransform/Translation/Y"        ;f32       #0                                        
+  "Skeleton/PostTransform/Translation/Z"        ;f32       #0                                        
+  "Skeleton/AutoKinds"                          ;bool      1                                         
+  "Skeleton/UnknownBones"                       ;enum      "Keep as Unknown"                         
+  "Skeleton/PreviewSkin"                        ;full_guid #18BAA6523DDCABDD #615D479BCA3267B        
+  "Skeleton/DropUnusedRig"                      ;bool      1                                         
+  "Skeleton/RootBone/Name"                      ;string    ""                                        
+  "Skeleton/RootBone/Rename"                    ;string    ""                                        
+  "Skeleton/RootBone/Kind"                      ;enum      "Auto"                                    
+  "Skeleton/RootBone/Type"                      ;enum      "NORMAL"                                  
+  "Skeleton/RootBone/Expose"                    ;bool      0                                         
+  "Skeleton/RootBone/DeleteBone"                ;bool      0                                         
+  "Skeleton/RootBone/KeepBone"                  ;bool      0                                         
+  "Skeleton/RootBone/LODLevel"                  ;s32       0                                         
+  "Skeleton/RootBone/Intent"                    ;enum      "Auto"                                    
+  "Skeleton/RootBone/Bones[]"                   ;s64       0                                         
+  "Skeleton/MaskGroups[]"                       ;s64       0                                         
+  "Skeleton/CompactTree"                        ;bool      1                                         
+  "Skeleton/JointLimits"                        ;enum      "Off"                                     
+  "Skeleton/Template"                           ;enum      "Auto"                                    
+  "Skeleton/LimbSetup"                          ;enum      "Auto (guessed)"                          
+  "Skeleton/BodyBone"                           ;string    ""                                        
+  "Skeleton/Limbs[]"                            ;s64       0                                         
+  "Skeleton/IKExclude[]"                        ;s64       0                                         
+  "Skeleton/LimbsFrom"                          ;string    ""                                        
+  "Skeleton/JointProfile"                       ;enum      "Humanoid v2"                             
+  "Skeleton/JointOverrides[]"                   ;s64       2                                         
+  "Skeleton/JointOverrides[G:0]/BoneName"       ;string    "RUpperArm"                               
+  "Skeleton/JointOverrides[G:0]/Source"         ;enum      "Custom"                                  
+  "Skeleton/JointOverrides[G:0]/Geometry"       ;enum      "Ball"                                    
+  "Skeleton/JointOverrides[G:0]/FrameSet"       ;bool      1                                         
+  "Skeleton/JointOverrides[G:0]/Frame/X"        ;f32       #3EFEB20B                                 
+  "Skeleton/JointOverrides[G:0]/Frame/Y"        ;f32       #3EFEB1F5                                 
+  "Skeleton/JointOverrides[G:0]/Frame/Z"        ;f32       #3F00A624                                 
+  "Skeleton/JointOverrides[G:0]/Frame/W"        ;f32       #3F00A62B                                 
+  "Skeleton/JointOverrides[G:0]/HingeMin"       ;f32       #0                                        
+  "Skeleton/JointOverrides[G:0]/HingeMax"       ;f32       #0                                        
+  "Skeleton/JointOverrides[G:0]/SwingY"         ;enum      "Limited"                                 
+  "Skeleton/JointOverrides[G:0]/SwingZ"         ;enum      "Limited"                                 
+  "Skeleton/JointOverrides[G:0]/Twist"          ;enum      "Limited"                                 
+  "Skeleton/JointOverrides[G:0]/SwingCentre/X"  ;f32       #C1742B65                                 
+  "Skeleton/JointOverrides[G:0]/SwingCentre/Y"  ;f32       #41D22A97                                 
+  "Skeleton/JointOverrides[G:0]/SwingRadius/X"  ;f32       #42CF39B7                                 
+  "Skeleton/JointOverrides[G:0]/SwingRadius/Y"  ;f32       #423CF59C                                 
+  "Skeleton/JointOverrides[G:0]/TwistCentre"    ;f32       #0                                        
+  "Skeleton/JointOverrides[G:0]/TwistHalf"      ;f32       #428C0000                                 
+  "Skeleton/JointOverrides[G:0]/Relaxed/X"      ;f32       #40E8566F                                 
+  "Skeleton/JointOverrides[G:0]/Relaxed/Y"      ;f32       #40999A18                                 
+  "Skeleton/JointOverrides[G:0]/Relaxed/Z"      ;f32       #40107347                                 
+  "Skeleton/JointOverrides[G:0]/Tone"           ;f32       #3F800000                                 
+  "Skeleton/JointOverrides[G:0]/Review"         ;enum      "Pending"                                 
+  "Skeleton/JointOverrides[G:0]/ReviewedHash"   ;string    ""                                        
+  "Skeleton/JointOverrides[G:0]/Provenance"     ;string    ""                                        
+  "Skeleton/JointOverrides[G:1]/BoneName"       ;string    "LUpperArm"                               
+  "Skeleton/JointOverrides[G:1]/Source"         ;enum      "Custom"                                  
+  "Skeleton/JointOverrides[G:1]/Geometry"       ;enum      "Ball"                                    
+  "Skeleton/JointOverrides[G:1]/FrameSet"       ;bool      1                                         
+  "Skeleton/JointOverrides[G:1]/Frame/X"        ;f32       #3F00A626                                 
+  "Skeleton/JointOverrides[G:1]/Frame/Y"        ;f32       #3F00A629                                 
+  "Skeleton/JointOverrides[G:1]/Frame/Z"        ;f32       #3EFEB201                                 
+  "Skeleton/JointOverrides[G:1]/Frame/W"        ;f32       #3EFEB1FE                                 
+  "Skeleton/JointOverrides[G:1]/HingeMin"       ;f32       #0                                        
+  "Skeleton/JointOverrides[G:1]/HingeMax"       ;f32       #0                                        
+  "Skeleton/JointOverrides[G:1]/SwingY"         ;enum      "Limited"                                 
+  "Skeleton/JointOverrides[G:1]/SwingZ"         ;enum      "Limited"                                 
+  "Skeleton/JointOverrides[G:1]/Twist"          ;enum      "Limited"                                 
+  "Skeleton/JointOverrides[G:1]/SwingCentre/X"  ;f32       #41742B65                                 
+  "Skeleton/JointOverrides[G:1]/SwingCentre/Y"  ;f32       #41D22A97                                 
+  "Skeleton/JointOverrides[G:1]/SwingRadius/X"  ;f32       #42CF39B7                                 
+  "Skeleton/JointOverrides[G:1]/SwingRadius/Y"  ;f32       #423CF59C                                 
+  "Skeleton/JointOverrides[G:1]/TwistCentre"    ;f32       #0                                        
+  "Skeleton/JointOverrides[G:1]/TwistHalf"      ;f32       #428C0000                                 
+  "Skeleton/JointOverrides[G:1]/Relaxed/X"      ;f32       #C0E8566F                                 
+  "Skeleton/JointOverrides[G:1]/Relaxed/Y"      ;f32       #40999A16                                 
+  "Skeleton/JointOverrides[G:1]/Relaxed/Z"      ;f32       #C0107347                                 
+  "Skeleton/JointOverrides[G:1]/Tone"           ;f32       #3F800000                                 
+  "Skeleton/JointOverrides[G:1]/Review"         ;enum      "Pending"                                 
+  "Skeleton/JointOverrides[G:1]/ReviewedHash"   ;string    ""                                        
+  "Skeleton/JointOverrides[G:1]/Provenance"     ;string    "mirrored from RUpperArm"                 
+  "Skeleton/PoseChecks[]"                       ;s64       0                                         
+
+[ BoneOverrides : 56 ]
+{ Parent:d  Name:s           Rename:s  Type:d  Expose:d  Delete:d  LOD:d }
+//--------  ---------------  --------  ------  --------  --------  -----
+     -1     "RootNode"          ""       0        0         1        0  
+      0     "xLIONHumanoid"     ""       0        0         1        0  
+      1     "Root"              ""       0        0         0        0  
+      2     "Hips"              ""       0        0         0        0  
+      3     "LThigh"            ""       0        0         0        0  
+      4     "LShin"             ""       0        0         0        0  
+      5     "LFoot"             ""       0        0         0        0  
+      6     "LToes"             ""       0        0         0        0  
+      3     "RThigh"            ""       0        0         0        0  
+      8     "RShin"             ""       0        0         0        0  
+      9     "RFoot"             ""       0        0         0        0  
+     10     "RToes"             ""       0        0         0        0  
+      3     "Spine1"            ""       0        0         0        0  
+     12     "Spine2"            ""       0        0         0        0  
+     13     "Chest"             ""       0        0         0        0  
+     14     "Neck1"             ""       0        0         0        0  
+     15     "Neck2"             ""       0        0         0        0  
+     16     "Head"              ""       0        0         0        0  
+     14     "LClavicle"         ""       0        0         0        0  
+     18     "LUpperArm"         ""       0        0         0        0  
+     19     "LForearm"          ""       0        0         0        0  
+     20     "LHand"             ""       0        0         0        0  
+     21     "LIndex1"           ""       0        0         0        0  
+     22     "LIndex2"           ""       0        0         0        0  
+     23     "LIndex3"           ""       0        0         0        0  
+     21     "LMiddle1"          ""       0        0         0        0  
+     25     "LMiddle2"          ""       0        0         0        0  
+     26     "LMiddle3"          ""       0        0         0        0  
+     21     "LPinky1"           ""       0        0         0        0  
+     28     "LPinky2"           ""       0        0         0        0  
+     29     "LPinky3"           ""       0        0         0        0  
+     21     "LRing1"            ""       0        0         0        0  
+     31     "LRing2"            ""       0        0         0        0  
+     32     "LRing3"            ""       0        0         0        0  
+     21     "LThumb1"           ""       0        0         0        0  
+     34     "LThumb2"           ""       0        0         0        0  
+     35     "LThumb3"           ""       0        0         0        0  
+     14     "RClavicle"         ""       0        0         0        0  
+     37     "RUpperArm"         ""       0        0         0        0  
+     38     "RForearm"          ""       0        0         0        0  
+     39     "RHand"             ""       0        0         0        0  
+     40     "RIndex1"           ""       0        0         0        0  
+     41     "RIndex2"           ""       0        0         0        0  
+     42     "RIndex3"           ""       0        0         0        0  
+     40     "RMiddle1"          ""       0        0         0        0  
+     44     "RMiddle2"          ""       0        0         0        0  
+     45     "RMiddle3"          ""       0        0         0        0  
+     40     "RPinky1"           ""       0        0         0        0  
+     47     "RPinky2"           ""       0        0         0        0  
+     48     "RPinky3"           ""       0        0         0        0  
+     40     "RRing1"            ""       0        0         0        0  
+     50     "RRing2"            ""       0        0         0        0  
+     51     "RRing3"            ""       0        0         0        0  
+     40     "RThumb1"           ""       0        0         0        0  
+     53     "RThumb2"           ""       0        0         0        0  
+     54     "RThumb3"           ""       0        0         0        0  
