@@ -391,7 +391,7 @@
   "node/Params[]"                              ;s64       1                                  
   "node/Params[G:0]/Name"                      ;string    "Default Texture"                  
   "node/Params[G:0]/Type"                      ;enum      "TEXTURE RESOURCE"                 
-  "node/Params[G:0]/TextureRef"                ;full_guid #5E1CE0A110000007 #6701D481518BD833
+  "node/Params[G:0]/TextureRef"                ;full_guid #36FCA8675E948005 #6701D481518BD833
   "node/Params[G:0]/bCanExpose"                ;bool      1                                  
   "node/Params[G:0]/bExpose"                   ;bool      0                                  
   "node/Params[G:0]/ParamID"                   ;u64       #3E47FDF7029DD1B4                  
@@ -601,7 +601,7 @@
   "param_decl/Default/Y"       ;f32       0                                  
   "param_decl/Default/Z"       ;f32       0                                  
   "param_decl/Default/W"       ;f32       0                                  
-  "param_decl/DefaultTexture"  ;full_guid #5E1CE0A110000007 #6701D481518BD833
+  "param_decl/DefaultTexture"  ;full_guid #36FCA8675E948005 #6701D481518BD833
   "param_decl/ValidMin/X"      ;f32       -3.40282347e+38                    
   "param_decl/ValidMin/Y"      ;f32       -3.40282347e+38                    
   "param_decl/ValidMin/Z"      ;f32       -3.40282347e+38                    

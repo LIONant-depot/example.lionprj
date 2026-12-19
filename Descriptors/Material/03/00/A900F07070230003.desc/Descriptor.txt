@@ -53,18 +53,18 @@
   "node/Params[G:0]/bCanExpose"                ;bool      0                                                                  
   "node/Params[G:1]/Name"                      ;string    "SamplerShadowMap"                                                 
   "node/Params[G:1]/Type"                      ;enum      "TEXTURE RESOURCE"                                                 
-  "node/Params[G:1]/TextureRef"                ;full_guid #A8AC000D81D711F3 #6701D481518BD833                                
+  "node/Params[G:1]/TextureRef"                ;full_guid #36FCA8675E948005 #6701D481518BD833                                
   "node/Params[G:1]/bCanExpose"                ;bool      1                                                                  
   "node/Params[G:1]/bExpose"                   ;bool      0                                                                  
   "node/Params[G:2]/Name"                      ;string    "SamplerNormal"                                                    
   "node/Params[G:2]/Type"                      ;enum      "TEXTURE RESOURCE"                                                 
-  "node/Params[G:2]/TextureRef"                ;full_guid #A8AC000D81D711F3 #6701D481518BD833                                
+  "node/Params[G:2]/TextureRef"                ;full_guid #36FCA8675E948005 #6701D481518BD833                                
   "node/Params[G:2]/bCanExpose"                ;bool      1                                                                  
   "node/Params[G:2]/bExpose"                   ;bool      1                                                                  
   "node/Params[G:2]/ExposeName"                ;string    "SamplerNormal"                                                    
   "node/Params[G:3]/Name"                      ;string    "SamplerAlbedo"                                                    
   "node/Params[G:3]/Type"                      ;enum      "TEXTURE RESOURCE"                                                 
-  "node/Params[G:3]/TextureRef"                ;full_guid #A8AC000D81D711F3 #6701D481518BD833                                
+  "node/Params[G:3]/TextureRef"                ;full_guid #36FCA8675E948005 #6701D481518BD833                                
   "node/Params[G:3]/bCanExpose"                ;bool      1                                                                  
   "node/Params[G:3]/bExpose"                   ;bool      1                                                                  
   "node/Params[G:3]/ExposeName"                ;string    "SamplerAlbedo"                                                    

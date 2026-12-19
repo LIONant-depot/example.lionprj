@@ -10,7 +10,7 @@
 [ xProperties : 5 ]
 { Name:s                        Value:?                                                             }
 //----------------------------  -------------------------------------------------------------------
-  "Info/Name"                   ;string    "alpha_metallix_sprite_sheet"                           
+  "Info/Name"                   ;string    "Default Normal"                           
   "Info/Comment"                ;string    "Example show casing how to compress a BC1 sprite sheet"
   "Info/Details/GUID"           ;full_guid #189E50CFD884005F #6701D481518BD833                     
   "Info/Details/RscLinks[]"     ;s64       1                                                       

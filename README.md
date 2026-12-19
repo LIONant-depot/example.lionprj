@@ -1,5 +1,16 @@
-# xresource_pipeline_example_project
-An example project for the xresource pipeline
+# example.lionprj - the xLION example project
+
+The project the [xLION](https://github.com/LIONant-depot/xLION) editor opens when it is started without a project. It shows how a
+game is put together in xLION: assets, prefabs, physics, a script module and a level you can play.
+
+* **Getting it:** you normally do not clone it yourself. Configuring xLION with CMake clones it next to the engine
+  (`xLION/example.lionprj`) and runs its `Install.bat`, which clones and builds the asset compilers (`Cache/Plugins`) and the
+  libraries they use (`Cache/dependencies`). See xLION's `documentation/getting_started.md`.
+* **Opening it:** start the editor (`xLION.exe`); with no project named it opens this one. The first open compiles every asset
+  into `Cache/`, which takes a while; later opens only compile what changed.
+* **What is in it today:** one small game, Soccer (below), and the engine's default materials, textures and font.
+* **Assets:** only assets anyone may use (public domain, an open font licence, or LIONant's own under MIT). Each one is listed,
+  with its source and licence, in [ASSETS_LICENSES.md](ASSETS_LICENSES.md).
 
 ## Soccer: a small game made with the editor
 

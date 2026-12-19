@@ -10,7 +10,7 @@
 [ xProperties : 5 ]
 { Name:s                        Value:?                                        }
 //----------------------------  ----------------------------------------------
-  "Info/Name"                   ;string    "Assets\arial.ttf (texture)"       
+  "Info/Name"                   ;string    "Karla MTSDF (texture)"            
   "Info/Comment"                ;string    ""                                 
   "Info/Details/GUID"           ;full_guid #D28D2B241BAFEB93 #6701D481518BD833
   "Info/Details/RscLinks[]"     ;s64       1                                  

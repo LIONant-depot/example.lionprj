@@ -10,7 +10,7 @@
 [ xProperties : 14 ]
 { Name:s                                Value:?                           }
 //------------------------------------  ---------------------------------
-  "Font/FontFile"                       ;wstring "Assets\\arial.ttf"     
+  "Font/FontFile"                       ;wstring "Assets\\Fonts\\Karla-Regular.ttf"     
   "Font/SampleTextFiles[]"              ;s64     1                       
   "Font/SampleTextFiles[G:0]"           ;wstring "Assets\\SampleText.txt"
   "Font/AlwaysIncludeAscii"             ;bool    1                       

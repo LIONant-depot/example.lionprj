@@ -10,7 +10,7 @@
 [ xProperties : 5 ]
 { Name:s                        Value:?                                        }
 //----------------------------  ----------------------------------------------
-  "Info/Name"                   ;string    "Arial MTSDF"                      
+  "Info/Name"                   ;string    "Karla MTSDF"                      
   "Info/Comment"                ;string    ""                                 
   "Info/Details/GUID"           ;full_guid #5549D8C8E9220001 #3285CB58BB79E1AD
   "Info/Details/RscLinks[]"     ;s64       1                                  
