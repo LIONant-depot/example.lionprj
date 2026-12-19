@@ -59,17 +59,19 @@
 //--------
     #401  
 
-[ xProperties : 8 ]
-{ Name:s               Value:?    }
-//-------------------  ----------
-  "Locomotion/Move/X"  ;f32    0 
-  "Locomotion/Move/Y"  ;f32    0 
-  "Locomotion/Move/Z"  ;f32    0 
-  "Locomotion/Face/X"  ;f32    0 
-  "Locomotion/Face/Y"  ;f32    0 
-  "Locomotion/Face/Z"  ;f32    0 
-  "Locomotion/Action"  ;string ""
-  "Locomotion/Inputs"  ;string ""
+[ xProperties : 10 ]
+{ Name:s                 Value:?             }
+//---------------------  -------------------
+  "Locomotion/Move/X"    ;f32    0          
+  "Locomotion/Move/Y"    ;f32    0          
+  "Locomotion/Move/Z"    ;f32    0          
+  "Locomotion/Face/X"    ;f32    0          
+  "Locomotion/Face/Y"    ;f32    0          
+  "Locomotion/Face/Z"    ;f32    0          
+  "Locomotion/Action"    ;string ""         
+  "Locomotion/Inputs"    ;string ""         
+  "Locomotion/LookLead"  ;f32    0.150000006
+  "Locomotion/Course"    ;string ""         
 
 [ xProperties : 19 ]
 { Name:s                                       Value:?  }
