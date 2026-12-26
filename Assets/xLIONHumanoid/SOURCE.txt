@@ -1,4 +1,4 @@
 xLION Humanoid v1 reference mannequin (R183/R184; design: areas/animation/plans/xlion_humanoid_skeleton_design_2026-11-28.md v2).
 Source: the mesh2motion mannequin (CC0 1.0 - E:\source_code\Animation\mesh2motion-app, LICENSE-CC0.MD): body A = static/assets/human/model.glb, body B = variations/mannequin-female.glb.
-Converted by D:\LIONant\xLION_Docs\tools\xlion_humanoid_from_m2m.py (Blender headless): our bone names (R184), the neck split in two, tip bones dropped, the A bind pose applied as the rest (arms 45 down, 10 forward, elbows 10 bent).
+Converted by a script of our own (Blender headless): our bone names (R184), the neck split in two, tip bones dropped, the A bind pose applied as the rest (arms 45 down, 10 forward, elbows 10 bent).
 Files: xLIONHumanoid.fbx / _VariantB.fbx (mesh + skeleton), *_Calibration.fbx (the T calibration pose, 2 identical frames), xLIONHumanoid_markers.json (heel, toe tip, palm), preview.png.
